@@ -1,104 +1,104 @@
 window.AGENTS_RADAR_LITE = {
-  "generatedAt": "2026-11-28T08:19:41.240Z",
-  "totalFetched": 497,
-  "uniqueCount": 424,
+  "generatedAt": "2026-11-29T07:52:37.736Z",
+  "totalFetched": 496,
+  "uniqueCount": 423,
   "candidates": [
     {
-      "id": "frontpage:hn:50670757",
-      "title": "Michael Nielsen took down his book on neural nets",
-      "url": "https://neuralnetworksanddeeplearning.com/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50670757",
+      "id": "frontpage:hn:50676723",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "hnUrl": "https://news.ycombinator.com/item?id=50676723",
       "source": "Hacker News",
-      "points": 502,
-      "comments": 311,
-      "createdAt": "2026-11-27T19:31:01",
+      "points": 1300,
+      "comments": 481,
+      "createdAt": "2026-11-28T11:51:27",
       "matchedQueries": [
         "front page"
       ],
-      "score": 1358,
-      "intro": "这篇来自 neuralnetworksanddeeplearning.com 的帖子主要介绍了：Michael Nielsen took down his book on neural nets相关内容，聚焦front page相关背景、功能和讨论点。",
+      "score": 2671,
+      "intro": "这篇来自 consumerrights.wiki 的帖子主要介绍了：Audible removes download option for purchased audiobooks相关内容，聚焦front page相关背景、功能和讨论点。",
       "reason": "high HN points, active discussion"
     },
     {
-      "id": "frontpage:hn:50668145",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "hnUrl": "https://news.ycombinator.com/item?id=50668145",
+      "id": "frontpage:hn:50676390",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50676390",
       "source": "Hacker News",
-      "points": 507,
-      "comments": 264,
-      "createdAt": "2026-11-27T15:40:31",
-      "matchedQueries": [
-        "front page"
-      ],
-      "score": 1244,
-      "intro": "这篇来自 infohawk.com 的帖子主要介绍了：Credit card skimming scripts using WebRTC found on popular shopping sites相关内容，聚焦front page相关背景、功能和讨论点。",
-      "reason": "high HN points, active discussion"
-    },
-    {
-      "id": "frontpage:hn:50643158",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "hnUrl": "https://news.ycombinator.com/item?id=50643158",
-      "source": "Hacker News",
-      "points": 428,
-      "comments": 268,
-      "createdAt": "2026-11-25T15:16:53",
+      "points": 962,
+      "comments": 375,
+      "createdAt": "2026-11-28T10:37:40",
       "matchedQueries": [
         "front page",
-        "OpenAI"
+        "Anthropic",
+        "Claude"
       ],
-      "score": 1163,
-      "intro": "这篇来自 generativehistory.substack.com 的帖子主要介绍了：GPT 6.2 Astra Solves a Historical Mystery相关内容，聚焦front page、OpenAI相关背景、功能和讨论点。",
+      "score": 2053,
+      "intro": "这篇来自 xinyadu.github.io 的帖子主要介绍了：Does Task Framing Change How Claude Code Works? A Preliminary Study相关内容，讨论 AI 编程工具的使用体验、限制和工作流变化。",
       "reason": "high HN points, active discussion, matched multiple AI queries"
     },
     {
-      "id": "frontpage:hn:50670855",
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "hnUrl": "https://news.ycombinator.com/item?id=50670855",
+      "id": "frontpage:hn:50678901",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "hnUrl": "https://news.ycombinator.com/item?id=50678901",
       "source": "Hacker News",
-      "points": 369,
+      "points": 799,
+      "comments": 323,
+      "createdAt": "2026-11-28T15:55:54",
+      "matchedQueries": [
+        "front page"
+      ],
+      "score": 1723,
+      "intro": "这篇来自 twitter.com 的帖子主要介绍了：Silently degrading the model's capabilities is sabotage相关内容，聚焦front page相关背景、功能和讨论点。",
+      "reason": "high HN points, active discussion"
+    },
+    {
+      "id": "frontpage:hn:50681509",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "hnUrl": "https://news.ycombinator.com/item?id=50681509",
+      "source": "Hacker News",
+      "points": 394,
       "comments": 217,
-      "createdAt": "2026-11-27T19:42:25",
+      "createdAt": "2026-11-28T20:07:37",
       "matchedQueries": [
         "front page"
       ],
-      "score": 980,
-      "intro": "这篇来自 oag.state.va.us 的帖子主要介绍了：States sue SpaceX to stop Grok from generating child sex images, revenge porn相关内容，聚焦front page相关背景、功能和讨论点。",
+      "score": 1010,
+      "intro": "这篇来自 emailfa.st 的帖子主要介绍了：Gmail \"Send as\" ends January 2027相关内容，聚焦front page相关背景、功能和讨论点。",
       "reason": "high HN points, active discussion"
     },
     {
-      "id": "frontpage:hn:50672565",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50672565",
+      "id": "frontpage:hn:50682381",
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "hnUrl": "https://news.ycombinator.com/item?id=50682381",
       "source": "Hacker News",
-      "points": 343,
-      "comments": 134,
-      "createdAt": "2026-11-27T23:06:29",
-      "matchedQueries": [
-        "front page",
-        "machine learning"
-      ],
-      "score": 771,
-      "intro": "这篇来自 research.google 的帖子主要介绍了：Google's DeepCrossAttention achieves comparable model quality up to 3x faster相关内容，聚焦front page、机器学习相关背景、功能和讨论点。",
-      "reason": "high HN points, active discussion, matched multiple AI queries"
-    },
-    {
-      "id": "frontpage:hn:50667726",
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50667726",
-      "source": "Hacker News",
-      "points": 367,
-      "comments": 124,
-      "createdAt": "2026-11-27T15:01:50",
+      "points": 326,
+      "comments": 195,
+      "createdAt": "2026-11-28T21:41:36",
       "matchedQueries": [
         "front page"
       ],
-      "score": 746,
-      "intro": "这篇来自 bouncemarket.minhanhday.com 的帖子主要介绍了：bouncemarket – a live prediction market game for a bouncing ball相关内容，聚焦front page相关背景、功能和讨论点。",
+      "score": 882,
+      "intro": "这篇来自 blog.jsbarretto.com 的帖子主要介绍了：The importance of understanding what the fuck is going on相关内容，聚焦front page相关背景、功能和讨论点。",
+      "reason": "high HN points, active discussion"
+    },
+    {
+      "id": "frontpage:hn:50681616",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "hnUrl": "https://news.ycombinator.com/item?id=50681616",
+      "source": "Hacker News",
+      "points": 444,
+      "comments": 128,
+      "createdAt": "2026-11-28T20:19:37",
+      "matchedQueries": [
+        "front page"
+      ],
+      "score": 854,
+      "intro": "这篇来自 tinysfo.com 的帖子主要介绍了：I made a tiny live replica of SFO相关内容，聚焦front page相关背景、功能和讨论点。",
       "reason": "high HN points, active discussion"
     },
     {
@@ -106,20 +106,20 @@ window.AGENTS_RADAR_LITE = {
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "source": "GitHub Trending",
-      "points": 328557,
-      "comments": 29203,
-      "stars": 328557,
-      "forks": 29203,
-      "starsToday": 922,
+      "points": 329327,
+      "comments": 29307,
+      "stars": 329327,
+      "forks": 29307,
+      "starsToday": 819,
       "language": "Shell",
-      "createdAt": "2026-11-28T08:19:25.419Z",
+      "createdAt": "2026-11-29T07:52:21.510Z",
       "pageDescription": "An agentic skills framework & software development methodology that works.",
       "githubTopics": [],
       "matchedQueries": [
         "trending",
         "AI agent"
       ],
-      "score": 639,
+      "score": 636,
       "intro": "这篇来自 github.com 的帖子主要介绍了：obra/superpowers相关内容，聚焦trending、AI Agent相关背景、功能和讨论点。",
       "reason": "high HN points, active discussion, matched multiple AI queries, fresh today"
     },
@@ -128,20 +128,20 @@ window.AGENTS_RADAR_LITE = {
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "source": "GitHub Trending",
-      "points": 211870,
-      "comments": 11155,
-      "stars": 211870,
-      "forks": 11155,
-      "starsToday": 822,
+      "points": 212489,
+      "comments": 11245,
+      "stars": 212489,
+      "forks": 11245,
+      "starsToday": 717,
       "language": "TypeScript",
-      "createdAt": "2026-11-28T08:19:25.420Z",
+      "createdAt": "2026-11-29T07:52:21.510Z",
       "pageDescription": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "githubTopics": [],
       "matchedQueries": [
         "trending",
         "AI agent"
       ],
-      "score": 617,
+      "score": 614,
       "intro": "这篇来自 github.com 的帖子主要介绍了：firecrawl/firecrawl相关内容，聚焦trending、AI Agent相关背景、功能和讨论点。",
       "reason": "high HN points, active discussion, matched multiple AI queries, fresh today"
     },
@@ -150,13 +150,13 @@ window.AGENTS_RADAR_LITE = {
       "title": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "source": "GitHub Trending",
-      "points": 74597,
-      "comments": 5039,
-      "stars": 74597,
-      "forks": 5039,
-      "starsToday": 725,
+      "points": 75087,
+      "comments": 5120,
+      "stars": 75087,
+      "forks": 5120,
+      "starsToday": 495,
       "language": "HTML",
-      "createdAt": "2026-11-28T08:19:25.420Z",
+      "createdAt": "2026-11-29T07:52:21.511Z",
       "pageDescription": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "githubTopics": [],
       "matchedQueries": [
@@ -165,7 +165,7 @@ window.AGENTS_RADAR_LITE = {
         "Claude",
         "Codex"
       ],
-      "score": 613,
+      "score": 603,
       "intro": "这篇来自 github.com 的帖子主要介绍了：cathrynlavery/diagram-design相关内容，讨论 AI 编程工具的使用体验、限制和工作流变化。",
       "reason": "high HN points, active discussion, matched multiple AI queries, fresh today"
     },
@@ -174,13 +174,13 @@ window.AGENTS_RADAR_LITE = {
       "title": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "source": "GitHub Trending",
-      "points": 76503,
-      "comments": 6807,
-      "stars": 76503,
-      "forks": 6807,
-      "starsToday": 675,
+      "points": 77009,
+      "comments": 6893,
+      "stars": 77009,
+      "forks": 6893,
+      "starsToday": 513,
       "language": "Python",
-      "createdAt": "2026-11-28T08:19:25.420Z",
+      "createdAt": "2026-11-29T07:52:21.511Z",
       "pageDescription": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "githubTopics": [],
       "matchedQueries": [
@@ -188,7 +188,7 @@ window.AGENTS_RADAR_LITE = {
         "AI",
         "AI agent"
       ],
-      "score": 601,
+      "score": 594,
       "intro": "这篇来自 github.com 的帖子主要介绍了：mvanhorn/last30days-skill相关内容，聚焦trending、人工智能、AI Agent相关背景、功能和讨论点。",
       "reason": "high HN points, active discussion, matched multiple AI queries, fresh today"
     },
@@ -197,13 +197,13 @@ window.AGENTS_RADAR_LITE = {
       "title": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "source": "GitHub Trending",
-      "points": 26497,
-      "comments": 2709,
-      "stars": 26497,
-      "forks": 2709,
-      "starsToday": 1608,
+      "points": 27648,
+      "comments": 2862,
+      "stars": 27648,
+      "forks": 2862,
+      "starsToday": 1367,
       "language": "Python",
-      "createdAt": "2026-11-28T08:19:25.419Z",
+      "createdAt": "2026-11-29T07:52:21.510Z",
       "pageDescription": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "githubTopics": [],
       "matchedQueries": [
@@ -211,30 +211,30 @@ window.AGENTS_RADAR_LITE = {
         "Anthropic",
         "Claude"
       ],
-      "score": 592,
+      "score": 590,
       "intro": "这篇来自 github.com 的帖子主要介绍了：elementalsouls/Claude-BugHunter相关内容，说明复现现象、影响范围和排查线索。",
       "reason": "high HN points, active discussion, matched multiple AI queries, fresh today"
     },
     {
-      "id": "trending:github.com/jingyaogong/minimind",
-      "title": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
+      "id": "trending:github.com/HKUDS/CLI-Anything",
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
       "source": "GitHub Trending",
-      "points": 72346,
-      "comments": 9462,
-      "stars": 72346,
-      "forks": 9462,
-      "starsToday": 660,
+      "points": 67720,
+      "comments": 6256,
+      "stars": 67720,
+      "forks": 6256,
+      "starsToday": 561,
       "language": "Python",
-      "createdAt": "2026-11-28T08:19:25.420Z",
-      "pageDescription": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "createdAt": "2026-11-29T07:52:21.510Z",
+      "pageDescription": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "githubTopics": [],
       "matchedQueries": [
         "trending",
-        "LLM"
+        "AI agent"
       ],
-      "score": 588,
-      "intro": "这篇来自 github.com 的帖子主要介绍了：jingyaogong/minimind相关内容，聚焦trending、大语言模型相关背景、功能和讨论点。",
+      "score": 578,
+      "intro": "这篇来自 github.com 的帖子主要介绍了：HKUDS/CLI-Anything相关内容，聚焦trending、AI Agent相关背景、功能和讨论点。",
       "reason": "high HN points, active discussion, matched multiple AI queries, fresh today"
     },
     {
@@ -242,12 +242,12 @@ window.AGENTS_RADAR_LITE = {
       "title": "morluto/rea",
       "url": "https://github.com/morluto/rea",
       "source": "GitHub",
-      "points": 481461,
-      "comments": 1090,
-      "stars": 481461,
-      "forks": 116914,
-      "openIssues": 1090,
-      "createdAt": "2026-11-28T08:18:30Z",
+      "points": 482520,
+      "comments": 1118,
+      "stars": 482520,
+      "forks": 117104,
+      "openIssues": 1118,
+      "createdAt": "2026-11-29T03:05:33Z",
       "pageDescription": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "githubTopics": [
         "agent-skills",
@@ -298,7 +298,7 @@ window.AGENTS_RADAR_LITE = {
         "Anthropic",
         "Claude"
       ],
-      "score": 512,
+      "score": 503,
       "intro": "这个 GitHub 项目主要介绍了：围绕 MCP 生态的开源项目，关注工具接入、上下文协议和 agent 集成。",
       "reason": "popular GitHub repo, active issue tracker, matched multiple AI topics, recently pushed"
     },
@@ -307,12 +307,12 @@ window.AGENTS_RADAR_LITE = {
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
-      "points": 266643,
-      "comments": 54940,
-      "stars": 266643,
-      "forks": 60530,
-      "openIssues": 54940,
-      "createdAt": "2026-11-28T08:18:02Z",
+      "points": 266843,
+      "comments": 54483,
+      "stars": 266843,
+      "forks": 60620,
+      "openIssues": 54483,
+      "createdAt": "2026-11-29T07:50:01Z",
       "pageDescription": "The agent that grows with you",
       "githubTopics": [
         "ai",
@@ -360,12 +360,12 @@ window.AGENTS_RADAR_LITE = {
       "title": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
-      "points": 212355,
-      "comments": 1298,
-      "stars": 212355,
-      "forks": 61691,
-      "openIssues": 1298,
-      "createdAt": "2026-11-28T08:07:46Z",
+      "points": 212413,
+      "comments": 1310,
+      "stars": 212413,
+      "forks": 61690,
+      "openIssues": 1310,
+      "createdAt": "2026-11-29T07:51:41Z",
       "pageDescription": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "githubTopics": [
         "ai",
@@ -413,7 +413,7 @@ window.AGENTS_RADAR_LITE = {
         "AI",
         "MCP"
       ],
-      "score": 488,
+      "score": 489,
       "intro": "这个 GitHub 项目主要介绍了：围绕 MCP 生态的开源项目，关注工具接入、上下文协议和 agent 集成。",
       "reason": "popular GitHub repo, active issue tracker, matched multiple AI topics, recently pushed"
     },
@@ -422,12 +422,12 @@ window.AGENTS_RADAR_LITE = {
       "title": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "source": "GitHub",
-      "points": 188215,
-      "comments": 773,
-      "stars": 188215,
-      "forks": 45826,
-      "openIssues": 773,
-      "createdAt": "2026-11-28T08:08:04Z",
+      "points": 188212,
+      "comments": 803,
+      "stars": 188212,
+      "forks": 45819,
+      "openIssues": 803,
+      "createdAt": "2026-11-29T07:45:44Z",
       "pageDescription": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
       "githubTopics": [
         "agentic-ai",
@@ -466,144 +466,16 @@ window.AGENTS_RADAR_LITE = {
       "reason": "popular GitHub repo, active issue tracker, matched multiple AI topics, recently pushed"
     },
     {
-      "id": "github:huggingface/transformers",
-      "title": "huggingface/transformers",
-      "url": "https://github.com/huggingface/transformers",
-      "source": "GitHub",
-      "points": 169320,
-      "comments": 1196,
-      "stars": 169320,
-      "forks": 35329,
-      "openIssues": 1196,
-      "createdAt": "2026-11-28T06:00:15Z",
-      "pageDescription": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-      "githubTopics": [
-        "audio",
-        "deep-learning",
-        "deepseek",
-        "gemma",
-        "glm",
-        "hacktoberfest",
-        "llm",
-        "machine-learning",
-        "model-hub",
-        "natural-language-processing",
-        "nlp",
-        "pretrained-models",
-        "python",
-        "pytorch",
-        "pytorch-transformers",
-        "qwen",
-        "speech-recognition",
-        "transformer",
-        "vlm"
-      ],
-      "matchedQueries": [
-        "llm",
-        "audio",
-        "deep-learning",
-        "deepseek",
-        "gemma",
-        "glm",
-        "hacktoberfest",
-        "machine-learning",
-        "model-hub",
-        "natural-language-processing",
-        "nlp",
-        "pretrained-models",
-        "python",
-        "pytorch",
-        "pytorch-transformers",
-        "qwen",
-        "speech-recognition",
-        "transformer",
-        "vlm",
-        "machine learning",
-        "LLM",
-        "DeepSeek"
-      ],
-      "score": 474,
-      "intro": "这个 GitHub 项目主要介绍了：大语言模型相关开源项目，关注模型应用、推理能力和工程落地。",
-      "reason": "popular GitHub repo, active issue tracker, matched multiple AI topics, recently pushed"
-    },
-    {
-      "id": "github:langchain-ai/langchain",
-      "title": "langchain-ai/langchain",
-      "url": "https://github.com/langchain-ai/langchain",
-      "source": "GitHub",
-      "points": 150095,
-      "comments": 788,
-      "stars": 150095,
-      "forks": 25185,
-      "openIssues": 788,
-      "createdAt": "2026-11-28T08:17:36Z",
-      "pageDescription": "The agent engineering platform.",
-      "githubTopics": [
-        "agents",
-        "ai",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "deepagents",
-        "enterprise",
-        "framework",
-        "gemini",
-        "generative-ai",
-        "langchain",
-        "langgraph",
-        "llm",
-        "multiagent",
-        "open-source",
-        "openai",
-        "pydantic",
-        "python",
-        "rag",
-        "typescript"
-      ],
-      "matchedQueries": [
-        "generative-ai",
-        "agents",
-        "ai",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "deepagents",
-        "enterprise",
-        "framework",
-        "gemini",
-        "langchain",
-        "langgraph",
-        "llm",
-        "multiagent",
-        "open-source",
-        "openai",
-        "pydantic",
-        "python",
-        "rag",
-        "typescript",
-        "AI",
-        "LLM",
-        "RAG",
-        "AI agent",
-        "OpenAI",
-        "Anthropic",
-        "Gemini"
-      ],
-      "score": 472,
-      "intro": "这个 GitHub 项目主要介绍了：面向 RAG 的开源工具，关注向量检索、知识库接入和工程集成。",
-      "reason": "popular GitHub repo, active issue tracker, matched multiple AI topics, recently pushed"
-    },
-    {
       "id": "github:langgenius/dify",
       "title": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
       "source": "GitHub",
-      "points": 162038,
-      "comments": 1324,
-      "stars": 162038,
-      "forks": 25571,
-      "openIssues": 1324,
-      "createdAt": "2026-11-28T06:15:49Z",
+      "points": 162082,
+      "comments": 1335,
+      "stars": 162082,
+      "forks": 25578,
+      "openIssues": 1335,
+      "createdAt": "2026-11-29T07:42:22Z",
       "pageDescription": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "githubTopics": [
         "agent",
@@ -656,7 +528,7 @@ window.AGENTS_RADAR_LITE = {
         "Claude",
         "DeepSeek"
       ],
-      "score": 470,
+      "score": 474,
       "intro": "这个 GitHub 项目主要介绍了：面向 RAG 的开源工具，关注向量检索、知识库接入和工程集成。",
       "reason": "popular GitHub repo, active issue tracker, matched multiple AI topics, recently pushed"
     },
@@ -665,13 +537,13 @@ window.AGENTS_RADAR_LITE = {
       "title": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
       "source": "GitHub",
-      "points": 188351,
-      "comments": 4814,
-      "stars": 188351,
-      "forks": 19251,
-      "openIssues": 4814,
-      "createdAt": "2026-11-28T04:13:22Z",
-      "pageDescription": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "points": 188444,
+      "comments": 4836,
+      "stars": 188444,
+      "forks": 19270,
+      "openIssues": 4836,
+      "createdAt": "2026-11-29T04:18:31Z",
+      "pageDescription": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "githubTopics": [
         "deepseek",
         "gemma",
@@ -707,7 +579,135 @@ window.AGENTS_RADAR_LITE = {
         "OpenAI",
         "DeepSeek"
       ],
-      "score": 466,
+      "score": 467,
+      "intro": "这个 GitHub 项目主要介绍了：大语言模型相关开源项目，关注模型应用、推理能力和工程落地。",
+      "reason": "popular GitHub repo, active issue tracker, matched multiple AI topics, recently pushed"
+    },
+    {
+      "id": "github:paperclipai/paperclip",
+      "title": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "source": "GitHub",
+      "points": 117995,
+      "comments": 6829,
+      "stars": 117995,
+      "forks": 19648,
+      "openIssues": 6829,
+      "createdAt": "2026-11-29T07:27:28Z",
+      "pageDescription": "The open-source app everyone uses to manage agents at work",
+      "githubTopics": [
+        "acpx",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "ai-governance",
+        "ai-tools",
+        "autonomous-agents",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "hermes",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "openclaw",
+        "project-management",
+        "workflow-automation"
+      ],
+      "matchedQueries": [
+        "claude",
+        "acpx",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "ai-governance",
+        "ai-tools",
+        "autonomous-agents",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "hermes",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "openclaw",
+        "project-management",
+        "workflow-automation",
+        "AI",
+        "LLM",
+        "AI agent",
+        "MCP",
+        "Anthropic",
+        "Claude",
+        "Codex"
+      ],
+      "score": 464,
+      "intro": "这个 GitHub 项目主要介绍了：围绕 MCP 生态的开源项目，关注工具接入、上下文协议和 agent 集成。",
+      "reason": "popular GitHub repo, active issue tracker, matched multiple AI topics, recently pushed"
+    },
+    {
+      "id": "github:huggingface/transformers",
+      "title": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "source": "GitHub",
+      "points": 169344,
+      "comments": 1217,
+      "stars": 169344,
+      "forks": 35331,
+      "openIssues": 1217,
+      "createdAt": "2026-11-28T22:10:12Z",
+      "pageDescription": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "githubTopics": [
+        "audio",
+        "deep-learning",
+        "deepseek",
+        "gemma",
+        "glm",
+        "hacktoberfest",
+        "llm",
+        "machine-learning",
+        "model-hub",
+        "natural-language-processing",
+        "nlp",
+        "pretrained-models",
+        "python",
+        "pytorch",
+        "pytorch-transformers",
+        "qwen",
+        "speech-recognition",
+        "transformer",
+        "vlm"
+      ],
+      "matchedQueries": [
+        "llm",
+        "audio",
+        "deep-learning",
+        "deepseek",
+        "gemma",
+        "glm",
+        "hacktoberfest",
+        "machine-learning",
+        "model-hub",
+        "natural-language-processing",
+        "nlp",
+        "pretrained-models",
+        "python",
+        "pytorch",
+        "pytorch-transformers",
+        "qwen",
+        "speech-recognition",
+        "transformer",
+        "vlm",
+        "machine learning",
+        "LLM",
+        "DeepSeek"
+      ],
+      "score": 461,
       "intro": "这个 GitHub 项目主要介绍了：大语言模型相关开源项目，关注模型应用、推理能力和工程落地。",
       "reason": "popular GitHub repo, active issue tracker, matched multiple AI topics, recently pushed"
     },
@@ -763,6 +763,29 @@ window.AGENTS_RADAR_LITE = {
       "reason": "matched multiple AI queries"
     },
     {
+      "id": "hf:2611.34051",
+      "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+      "url": "https://huggingface.co/papers/2611.34051",
+      "source": "HF Papers",
+      "points": 137,
+      "comments": 0,
+      "upvotes": 137,
+      "authors": [],
+      "categories": [
+        "HF Daily Papers"
+      ],
+      "createdAt": "2026-11-25T00:00:00.000Z",
+      "abstract": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry betw",
+      "pageDescription": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry betw",
+      "matchedQueries": [
+        "HF daily"
+      ],
+      "googleScholarUrl": "https://scholar.google.com/scholar?q=Stable%20Gated%20DeltaNet-2%3A%20Understanding%20and%20Mitigating%20Recurrent%20State%20Instability",
+      "score": 172,
+      "intro": "这篇来自 huggingface.co 的帖子主要介绍了：Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability相关内容，聚焦HF daily相关背景、功能和讨论点。",
+      "reason": "high HN points"
+    },
+    {
       "id": "arxiv:2611.34813v1",
       "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
       "url": "https://arxiv.org/abs/2611.34813v1",
@@ -816,36 +839,13 @@ window.AGENTS_RADAR_LITE = {
       "reason": "matched multiple AI queries"
     },
     {
-      "id": "hf:2611.34051",
-      "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
-      "url": "https://huggingface.co/papers/2611.34051",
-      "source": "HF Papers",
-      "points": 129,
-      "comments": 0,
-      "upvotes": 129,
-      "authors": [],
-      "categories": [
-        "HF Daily Papers"
-      ],
-      "createdAt": "2026-11-25T00:00:00.000Z",
-      "abstract": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry betw",
-      "pageDescription": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training. We trace these failures to the asymmetry betw",
-      "matchedQueries": [
-        "HF daily"
-      ],
-      "googleScholarUrl": "https://scholar.google.com/scholar?q=Stable%20Gated%20DeltaNet-2%3A%20Understanding%20and%20Mitigating%20Recurrent%20State%20Instability",
-      "score": 162,
-      "intro": "这篇来自 huggingface.co 的帖子主要介绍了：Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability相关内容，聚焦HF daily相关背景、功能和讨论点。",
-      "reason": "high HN points"
-    },
-    {
       "id": "hf:2611.34232",
       "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
       "url": "https://huggingface.co/papers/2611.34232",
       "source": "HF Papers",
-      "points": 107,
+      "points": 115,
       "comments": 0,
-      "upvotes": 107,
+      "upvotes": 115,
       "authors": [],
       "categories": [
         "HF Daily Papers"
@@ -858,7 +858,7 @@ window.AGENTS_RADAR_LITE = {
         "AI agent"
       ],
       "googleScholarUrl": "https://scholar.google.com/scholar?q=OS-Omni%3A%20Benchmarking%20Generalist%20Computer-Using%20Agents%20on%20Long-Horizon%20Workflows%20Across%20Platforms",
-      "score": 151,
+      "score": 160,
       "intro": "这篇来自 huggingface.co 的帖子主要介绍了：OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms相关内容，聚焦HF daily、AI Agent相关背景、功能和讨论点。",
       "reason": "high HN points, matched multiple AI queries"
     },
@@ -868,7 +868,7 @@ window.AGENTS_RADAR_LITE = {
       "url": "https://www.semanticscholar.org/paper/f8acab9a1a16b7e7a0a2d4f288a0e9817f61e812",
       "pdfUrl": "",
       "source": "Semantic Scholar",
-      "points": 45,
+      "points": 46,
       "comments": 3,
       "authors": [
         "F. Kamalov",
@@ -886,7 +886,7 @@ window.AGENTS_RADAR_LITE = {
       ],
       "venue": "arXiv.org",
       "year": 2025,
-      "citations": 45,
+      "citations": 46,
       "influentialCitations": 3,
       "createdAt": "2025-04-25",
       "updatedAt": "2025-04-25",
@@ -906,7 +906,7 @@ window.AGENTS_RADAR_LITE = {
         "LLM"
       ],
       "googleScholarUrl": "https://scholar.google.com/scholar?q=Evolution%20of%20AI%20in%20Education%3A%20Agentic%20Workflows",
-      "score": 129,
+      "score": 130,
       "intro": "这篇来自 semanticscholar.org 的帖子主要介绍了：Evolution of AI in Education: Agentic Workflows相关内容，聚焦AI Agent、Computer Science、arXiv.org、人工智能、大语言模型相关背景、功能和讨论点。",
       "reason": "matched multiple AI queries"
     },
@@ -1032,6 +1032,29 @@ window.AGENTS_RADAR_LITE = {
       "reason": "matched multiple AI queries"
     },
     {
+      "id": "rss:qbitai:https://www.qbitai.com/2026/11/513611.html",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "source": "QbitAI",
+      "points": 0,
+      "comments": 0,
+      "createdAt": "2026-11-29T03:30:12.000Z",
+      "pageDescription": "马斯克：亟需反内鬼机制",
+      "categories": [
+        "资讯",
+        "Anthropic"
+      ],
+      "matchedQueries": [
+        "资讯",
+        "Anthropic",
+        "AI",
+        "Claude"
+      ],
+      "score": 91,
+      "intro": "这篇来自 qbitai.com 的帖子主要介绍了：刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错相关内容，聚焦资讯、Anthropic、人工智能、Claude相关背景、功能和讨论点。",
+      "reason": "matched multiple AI queries, fresh today"
+    },
+    {
       "id": "paperscool:2611.34785",
       "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
       "url": "https://arxiv.org/abs/2611.34785",
@@ -1061,111 +1084,94 @@ window.AGENTS_RADAR_LITE = {
       "score": 70,
       "intro": "这篇来自 arxiv.org 的帖子主要介绍了：PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank相关内容，聚焦papers.cool、人工智能、大语言模型、提示词工程、AI 安全相关背景、功能和讨论点。",
       "reason": "matched multiple AI queries"
-    },
-    {
-      "id": "rss:solidot:https://www.solidot.org/story?sid=86015",
-      "title": "Kimi 向科学家提供最高 2 万美元 API 免费额度",
-      "url": "https://www.solidot.org/story?sid=86015",
-      "source": "Solidot",
-      "points": 0,
-      "comments": 0,
-      "createdAt": "2026-11-27T16:14:48.000Z",
-      "pageDescription": "Kimi 大模型开发商月之暗面宣布了 Kimi for Science 项目，欢迎自然科学、工程学及相关交叉学科领域的研究人员加入。月之暗面表示，“科学始终源于人类的好奇心、严谨的探索精神，以及对未知世界的不懈追求。一个有价值的科学假设，往往需要经过大量的文献调研、数据分析和反复验证。而一次意料之外的发现，也可能成为下一项重大突破的起点。然而受限于时间、算力与人力资源，许多值得深入探索的想法，始终未能获得应有的关注与投入。我们相信 AI 能加速科学研究，拓展探索与发现的边界，帮助研究者突破时间、资源与研究方法的局限，让更多大胆而富有想象力的科学构想从可能走向现实。”月之暗面将向入选的研究人员提供最高 20,000 美元的 Kimi API 额度（约 70 亿 token），具体金额将根据研究需求及评估结果确定。",
-      "categories": [],
-      "matchedQueries": [
-        "AI"
-      ],
-      "score": 28,
-      "intro": "这篇来自 solidot.org 的帖子主要介绍了：Kimi 向科学家提供最高 2 万美元 API 免费额度相关内容，聚焦人工智能相关背景、功能和讨论点。",
-      "reason": "balanced activity signal"
     }
   ],
   "recommendations": [
     {
-      "id": "frontpage:hn:50670757",
-      "title": "Michael Nielsen took down his book on neural nets",
-      "url": "https://neuralnetworksanddeeplearning.com/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50670757",
+      "id": "frontpage:hn:50676723",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "hnUrl": "https://news.ycombinator.com/item?id=50676723",
       "source": "Hacker News",
-      "points": 502,
-      "comments": 311,
-      "createdAt": "2026-11-27T19:31:01",
+      "points": 1300,
+      "comments": 481,
+      "createdAt": "2026-11-28T11:51:27",
       "matchedQueries": [
         "front page"
       ],
-      "score": 1358,
-      "intro": "这篇来自 neuralnetworksanddeeplearning.com 的帖子主要介绍了：Michael Nielsen took down his book on neural nets相关内容，聚焦front page相关背景、功能和讨论点。",
+      "score": 2671,
+      "intro": "这篇来自 consumerrights.wiki 的帖子主要介绍了：Audible removes download option for purchased audiobooks相关内容，聚焦front page相关背景、功能和讨论点。",
       "reason": "high HN points, active discussion"
     },
     {
-      "id": "frontpage:hn:50668145",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "hnUrl": "https://news.ycombinator.com/item?id=50668145",
+      "id": "frontpage:hn:50676390",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "hnUrl": "https://news.ycombinator.com/item?id=50676390",
       "source": "Hacker News",
-      "points": 507,
-      "comments": 264,
-      "createdAt": "2026-11-27T15:40:31",
-      "matchedQueries": [
-        "front page"
-      ],
-      "score": 1244,
-      "intro": "这篇来自 infohawk.com 的帖子主要介绍了：Credit card skimming scripts using WebRTC found on popular shopping sites相关内容，聚焦front page相关背景、功能和讨论点。",
-      "reason": "high HN points, active discussion"
-    },
-    {
-      "id": "frontpage:hn:50643158",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-      "hnUrl": "https://news.ycombinator.com/item?id=50643158",
-      "source": "Hacker News",
-      "points": 428,
-      "comments": 268,
-      "createdAt": "2026-11-25T15:16:53",
+      "points": 962,
+      "comments": 375,
+      "createdAt": "2026-11-28T10:37:40",
       "matchedQueries": [
         "front page",
-        "OpenAI"
+        "Anthropic",
+        "Claude"
       ],
-      "score": 1163,
-      "intro": "这篇来自 generativehistory.substack.com 的帖子主要介绍了：GPT 6.2 Astra Solves a Historical Mystery相关内容，聚焦front page、OpenAI相关背景、功能和讨论点。",
+      "score": 2053,
+      "intro": "这篇来自 xinyadu.github.io 的帖子主要介绍了：Does Task Framing Change How Claude Code Works? A Preliminary Study相关内容，讨论 AI 编程工具的使用体验、限制和工作流变化。",
       "reason": "high HN points, active discussion, matched multiple AI queries"
     },
     {
-      "id": "frontpage:hn:50670855",
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "hnUrl": "https://news.ycombinator.com/item?id=50670855",
+      "id": "frontpage:hn:50678901",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "hnUrl": "https://news.ycombinator.com/item?id=50678901",
       "source": "Hacker News",
-      "points": 369,
+      "points": 799,
+      "comments": 323,
+      "createdAt": "2026-11-28T15:55:54",
+      "matchedQueries": [
+        "front page"
+      ],
+      "score": 1723,
+      "intro": "这篇来自 twitter.com 的帖子主要介绍了：Silently degrading the model's capabilities is sabotage相关内容，聚焦front page相关背景、功能和讨论点。",
+      "reason": "high HN points, active discussion"
+    },
+    {
+      "id": "frontpage:hn:50681509",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "hnUrl": "https://news.ycombinator.com/item?id=50681509",
+      "source": "Hacker News",
+      "points": 394,
       "comments": 217,
-      "createdAt": "2026-11-27T19:42:25",
+      "createdAt": "2026-11-28T20:07:37",
       "matchedQueries": [
         "front page"
       ],
-      "score": 980,
-      "intro": "这篇来自 oag.state.va.us 的帖子主要介绍了：States sue SpaceX to stop Grok from generating child sex images, revenge porn相关内容，聚焦front page相关背景、功能和讨论点。",
+      "score": 1010,
+      "intro": "这篇来自 emailfa.st 的帖子主要介绍了：Gmail \"Send as\" ends January 2027相关内容，聚焦front page相关背景、功能和讨论点。",
       "reason": "high HN points, active discussion"
     },
     {
-      "id": "frontpage:hn:50672565",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "hnUrl": "https://news.ycombinator.com/item?id=50672565",
+      "id": "frontpage:hn:50682381",
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "hnUrl": "https://news.ycombinator.com/item?id=50682381",
       "source": "Hacker News",
-      "points": 343,
-      "comments": 134,
-      "createdAt": "2026-11-27T23:06:29",
+      "points": 326,
+      "comments": 195,
+      "createdAt": "2026-11-28T21:41:36",
       "matchedQueries": [
-        "front page",
-        "machine learning"
+        "front page"
       ],
-      "score": 771,
-      "intro": "这篇来自 research.google 的帖子主要介绍了：Google's DeepCrossAttention achieves comparable model quality up to 3x faster相关内容，聚焦front page、机器学习相关背景、功能和讨论点。",
-      "reason": "high HN points, active discussion, matched multiple AI queries"
+      "score": 882,
+      "intro": "这篇来自 blog.jsbarretto.com 的帖子主要介绍了：The importance of understanding what the fuck is going on相关内容，聚焦front page相关背景、功能和讨论点。",
+      "reason": "high HN points, active discussion"
     }
   ],
   "paperRadar": {
-    "generatedAt": "2026-11-28T08:19:41.221Z",
+    "generatedAt": "2026-11-29T07:52:37.720Z",
     "totalFetched": 207,
     "uniqueCount": 168,
     "candidates": [
@@ -1207,9 +1213,9 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "a novel application of",
         "datasetHint": "",
         "readingAdvice": "值得浏览",
-        "score": 214,
+        "score": 206,
         "intro": "这篇 arXiv 论文主要介绍了：面向科研文献综述的 RAG/Agent 方法，关注检索增强、引用依据和论文阅读流程。",
-        "reason": "fresh paper, matched RAG, matched AI safety, CS AI category, has PDF"
+        "reason": "matched RAG, matched AI safety, CS AI category, has PDF"
       },
       {
         "id": "arxiv:2611.34813v1",
@@ -1263,47 +1269,9 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "",
         "datasetHint": "",
         "readingAdvice": "值得浏览",
-        "score": 213,
+        "score": 205,
         "intro": "这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。",
-        "reason": "fresh paper, matched AI agent, CS AI category, has PDF"
-      },
-      {
-        "id": "arxiv:2611.34777v1",
-        "title": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
-        "url": "https://arxiv.org/abs/2611.34777v1",
-        "pdfUrl": "https://arxiv.org/pdf/2611.34777v1",
-        "source": "arXiv",
-        "points": 0,
-        "comments": 0,
-        "authors": [
-          "Haowen Hou",
-          "Yicheng Liu",
-          "Zhen Huang",
-          "Jiaqi Wang"
-        ],
-        "categories": [
-          "cs.LG",
-          "cs.AI",
-          "cs.CL"
-        ],
-        "createdAt": "2026-11-25T17:38:00Z",
-        "updatedAt": "2026-11-25T17:38:00Z",
-        "abstract": "Group-based reinforcement learning with verifiable rewards often yields all-fail groups on long-horizon agent tasks: every sampled trajectory receives zero reward, leaving group-relative methods without a reward-based policy gradient. A common remedy supplies complete solutions from a stronger model, but full trajectories are expensive and expose the learner to long off-policy histories. We introduce SPLICE, which constructs local training targets from failed current-policy trajectories online. For each all-fail group, a proposal model selects a splice point in a current-policy trajectory and generates several bounded options from that point. We estimate each option's value using repeated current-policy continuations, convert positive estimates into a return-weighted local target, and fit the current policy on the options. We evaluate SPLICE across two policy families on two long-horizon agent tasks, Software Engineering with SWE-bench Verified and Deep Research with BrowseComp-Plus. SPLICE outperforms GRPO and full-trajectory guidance baselines in all four settings, improving over GRPO by 2.8--9.8 percentage points. On initially failed SWE tasks, it raises GRPO's graduation rate by 10.8 percentage points. Further experiments show that SPLICE improves performance while reducing costly proposal-model computation.",
-        "pageDescription": "Group-based reinforcement learning with verifiable rewards often yields all-fail groups on long-horizon agent tasks: every sampled trajectory receives zero reward, leaving group-relative methods without a reward-based policy gradient. A common remedy supplies complete solutions from a stronger model, but full trajectories are expensive and expose the learner to long off-policy histories. We introduce SPLICE, which constructs local training targets from failed current-policy trajectories online. For each all-fail group, a proposal model selects a splice point in a current-policy trajectory and generates several bounded options from that point. We estimate each option's value using repeated current-policy continuations, convert positive estimates into a return-weighted local target, and fit the current policy on the options. We evaluate SPLICE across two policy families on two long-horizon agent tasks, Software Engineering with SWE-bench Verified and Deep Research with BrowseComp-Plus. SPLICE outperforms GRPO and full-trajectory guidance baselines in all four settings, improving over GRPO by 2.8--9.8 percentage points. On initially failed SWE tasks, it raises GRPO's graduation rate by 10.8 percentage points. Further experiments show that SPLICE improves performance while reducing costly proposal-model computation.",
-        "matchedQueries": [
-          "AI agent",
-          "cs.LG",
-          "cs.AI",
-          "cs.CL",
-          "AI"
-        ],
-        "googleScholarUrl": "https://scholar.google.com/scholar?q=When%20Every%20Rollout%20Fails%3A%20Splicing%20Learner-Conditioned%20Options%20into%20Long-Horizon%20Agent%20RL",
-        "methodHint": "SPLICE",
-        "datasetHint": "",
-        "readingAdvice": "值得浏览",
-        "score": 212,
-        "intro": "这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。",
-        "reason": "fresh paper, matched AI agent, CS AI category, has PDF"
+        "reason": "matched AI agent, CS AI category, has PDF"
       },
       {
         "id": "arxiv:2611.34928v1",
@@ -1344,9 +1312,47 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "Diverse Alternative Reasoning Traces",
         "datasetHint": "AIME",
         "readingAdvice": "值得浏览",
-        "score": 211,
+        "score": 204,
         "intro": "这篇 arXiv 论文主要介绍了：面向科研文献综述的 RAG/Agent 方法，关注检索增强、引用依据和论文阅读流程。",
-        "reason": "fresh paper, matched LLM, matched AI safety, CS AI category, has PDF"
+        "reason": "matched LLM, matched AI safety, CS AI category, has PDF"
+      },
+      {
+        "id": "arxiv:2611.34777v1",
+        "title": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
+        "url": "https://arxiv.org/abs/2611.34777v1",
+        "pdfUrl": "https://arxiv.org/pdf/2611.34777v1",
+        "source": "arXiv",
+        "points": 0,
+        "comments": 0,
+        "authors": [
+          "Haowen Hou",
+          "Yicheng Liu",
+          "Zhen Huang",
+          "Jiaqi Wang"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "createdAt": "2026-11-25T17:38:00Z",
+        "updatedAt": "2026-11-25T17:38:00Z",
+        "abstract": "Group-based reinforcement learning with verifiable rewards often yields all-fail groups on long-horizon agent tasks: every sampled trajectory receives zero reward, leaving group-relative methods without a reward-based policy gradient. A common remedy supplies complete solutions from a stronger model, but full trajectories are expensive and expose the learner to long off-policy histories. We introduce SPLICE, which constructs local training targets from failed current-policy trajectories online. For each all-fail group, a proposal model selects a splice point in a current-policy trajectory and generates several bounded options from that point. We estimate each option's value using repeated current-policy continuations, convert positive estimates into a return-weighted local target, and fit the current policy on the options. We evaluate SPLICE across two policy families on two long-horizon agent tasks, Software Engineering with SWE-bench Verified and Deep Research with BrowseComp-Plus. SPLICE outperforms GRPO and full-trajectory guidance baselines in all four settings, improving over GRPO by 2.8--9.8 percentage points. On initially failed SWE tasks, it raises GRPO's graduation rate by 10.8 percentage points. Further experiments show that SPLICE improves performance while reducing costly proposal-model computation.",
+        "pageDescription": "Group-based reinforcement learning with verifiable rewards often yields all-fail groups on long-horizon agent tasks: every sampled trajectory receives zero reward, leaving group-relative methods without a reward-based policy gradient. A common remedy supplies complete solutions from a stronger model, but full trajectories are expensive and expose the learner to long off-policy histories. We introduce SPLICE, which constructs local training targets from failed current-policy trajectories online. For each all-fail group, a proposal model selects a splice point in a current-policy trajectory and generates several bounded options from that point. We estimate each option's value using repeated current-policy continuations, convert positive estimates into a return-weighted local target, and fit the current policy on the options. We evaluate SPLICE across two policy families on two long-horizon agent tasks, Software Engineering with SWE-bench Verified and Deep Research with BrowseComp-Plus. SPLICE outperforms GRPO and full-trajectory guidance baselines in all four settings, improving over GRPO by 2.8--9.8 percentage points. On initially failed SWE tasks, it raises GRPO's graduation rate by 10.8 percentage points. Further experiments show that SPLICE improves performance while reducing costly proposal-model computation.",
+        "matchedQueries": [
+          "AI agent",
+          "cs.LG",
+          "cs.AI",
+          "cs.CL",
+          "AI"
+        ],
+        "googleScholarUrl": "https://scholar.google.com/scholar?q=When%20Every%20Rollout%20Fails%3A%20Splicing%20Learner-Conditioned%20Options%20into%20Long-Horizon%20Agent%20RL",
+        "methodHint": "SPLICE",
+        "datasetHint": "",
+        "readingAdvice": "值得浏览",
+        "score": 204,
+        "intro": "这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。",
+        "reason": "matched AI agent, CS AI category, has PDF"
       },
       {
         "id": "arxiv:2611.34935v1",
@@ -1386,9 +1392,9 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "",
         "datasetHint": "",
         "readingAdvice": "值得浏览",
-        "score": 208,
+        "score": 200,
         "intro": "这篇 arXiv 论文主要介绍了：多模态模型的训练与应用，关注视觉语言理解、跨模态推理和评测方法。",
-        "reason": "fresh paper, matched LLM, matched Multimodal, CS AI category, has PDF"
+        "reason": "matched LLM, matched Multimodal, CS AI category, has PDF"
       },
       {
         "id": "arxiv:2611.33639v1",
@@ -1426,7 +1432,7 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "",
         "datasetHint": "",
         "readingAdvice": "值得浏览",
-        "score": 208,
+        "score": 200,
         "intro": "这篇 arXiv 论文主要介绍了：AI 编程与代码生成方法，关注开发任务自动化、程序理解和工程评测。",
         "reason": "matched AI agent, matched AI coding, CS AI category, has PDF"
       },
@@ -1467,9 +1473,84 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "",
         "datasetHint": "",
         "readingAdvice": "值得浏览",
-        "score": 206,
+        "score": 198,
         "intro": "这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。",
-        "reason": "fresh paper, matched AI agent, matched AI safety, CS AI category, has PDF"
+        "reason": "matched AI agent, matched AI safety, CS AI category, has PDF"
+      },
+      {
+        "id": "arxiv:2611.34881v1",
+        "title": "Stranger Things: When Objects Appear Without Their Typical Neighbors",
+        "url": "https://arxiv.org/abs/2611.34881v1",
+        "pdfUrl": "https://arxiv.org/pdf/2611.34881v1",
+        "source": "arXiv",
+        "points": 0,
+        "comments": 0,
+        "authors": [
+          "Siddhartha Gairola",
+          "Jiahao Xie",
+          "Anna Kukleva",
+          "Francesco Locatello",
+          "Bernt Schiele"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "createdAt": "2026-11-25T18:39:28Z",
+        "updatedAt": "2026-11-25T18:39:28Z",
+        "abstract": "Visual context is a powerful cue for object recognition: scenes inform what, where, and at what scale objects are likely to appear. Yet over-reliance on context becomes a failure mode when models predict objects based on their typical neighbors rather than the objects' own visual features, which we call typicality bias. While extensively studied in the pre-Transformer era, it has often been assumed that architectural and scale improvements would naturally solve it, and a systematic diagnostic across the modern vision stack remains absent. We provide such a diagnostic framework. We measure typicality bias via normalized pointwise mutual information (NPMI) over object pairs, and introduce STRANGE-Bench (Synthetic Typicality-RANked Grounded Evaluation Benchmark): a photorealistic, layout-controlled benchmark spanning 17 sub-tiers from typical to never-co-occurring object pairs. Across five model families (specialist detectors, open-vocabulary detectors, self-supervised, vision-language, and multimodal large language models) and three recognition tasks (supervised detection, open-vocabulary detection, and classification), the bias is prevalent: gaps of 5-11 p.p. persist when objects appear outside their typical company, and do not consistently shrink with scale. To mitigate it, we turn to data augmentation: existing augmentations are designed for visual diversity, not for breaking co-occurrence shortcuts, and sample from the very distribution that produces typicality bias. We propose Anchor-Atypicality Sampling (AAS), a simple sampling rule for paste-based augmentations that uses the NPMI signal to tilt the training-time co-occurrence distribution toward atypical partners. AAS reduces the typicality gap by up to 1.6 p.p. on natural-image COCO splits and 23.0 p.p. on synthetic STRANGE-Bench across three model families, without sacrificing overall performance.",
+        "pageDescription": "Visual context is a powerful cue for object recognition: scenes inform what, where, and at what scale objects are likely to appear. Yet over-reliance on context becomes a failure mode when models predict objects based on their typical neighbors rather than the objects' own visual features, which we call typicality bias. While extensively studied in the pre-Transformer era, it has often been assumed that architectural and scale improvements would naturally solve it, and a systematic diagnostic across the modern vision stack remains absent. We provide such a diagnostic framework. We measure typicality bias via normalized pointwise mutual information (NPMI) over object pairs, and introduce STRANGE-Bench (Synthetic Typicality-RANked Grounded Evaluation Benchmark): a photorealistic, layout-controlled benchmark spanning 17 sub-tiers from typical to never-co-occurring object pairs. Across five model families (specialist detectors, open-vocabulary detectors, self-supervised, vision-language, and multimodal large language models) and three recognition tasks (supervised detection, open-vocabulary detection, and classification), the bias is prevalent: gaps of 5-11 p.p. persist when objects appear outside their typical company, and do not consistently shrink with scale. To mitigate it, we turn to data augmentation: existing augmentations are designed for visual diversity, not for breaking co-occurrence shortcuts, and sample from the very distribution that produces typicality bias. We propose Anchor-Atypicality Sampling (AAS), a simple sampling rule for paste-based augmentations that uses the NPMI signal to tilt the training-time co-occurrence distribution toward atypical partners. AAS reduces the typicality gap by up to 1.6 p.p. on natural-image COCO splits and 23.0 p.p. on synthetic STRANGE-Bench across three model families, without sacrificing overall performance.",
+        "matchedQueries": [
+          "LLM",
+          "cs.CV",
+          "cs.LG",
+          "machine learning",
+          "Multimodal",
+          "AI safety"
+        ],
+        "googleScholarUrl": "https://scholar.google.com/scholar?q=Stranger%20Things%3A%20When%20Objects%20Appear%20Without%20Their%20Typical%20Neighbors",
+        "methodHint": "Anchor-Atypicality Sampling",
+        "datasetHint": "",
+        "readingAdvice": "值得浏览",
+        "score": 198,
+        "intro": "这篇 arXiv 论文主要介绍了：多模态模型的训练与应用，关注视觉语言理解、跨模态推理和评测方法。",
+        "reason": "matched LLM, matched Multimodal, matched AI safety, CS AI category, has PDF"
+      },
+      {
+        "id": "arxiv:2611.34870v1",
+        "title": "Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation",
+        "url": "https://arxiv.org/abs/2611.34870v1",
+        "pdfUrl": "https://arxiv.org/pdf/2611.34870v1",
+        "source": "arXiv",
+        "points": 0,
+        "comments": 0,
+        "authors": [
+          "Steve Brown"
+        ],
+        "categories": [
+          "cs.DB",
+          "cs.AI",
+          "cs.SE"
+        ],
+        "createdAt": "2026-11-25T18:34:46Z",
+        "updatedAt": "2026-11-25T18:34:46Z",
+        "abstract": "Merging RDF serializations creates ordering conflicts and misses semantic ones. We describe and evaluate a three-way merge in which the schema defines a conflict: set algebra combines canonical triples, and a slot is contended only where a SHACL shape bounds its cardinality and both sides' changes cannot stand within that bound. Unbounded predicates union; contended slots go to a person. The same shapes graph validates the result. We do not claim the first three-way merge for RDF. Our contribution is an implementation in a production multi-agent store and an evaluation against a reimplementation of Quit Store's Context Merge overlap rule, which it extends rather than replaces, and six other strategies. Across five synthetic seeds, the shape-aware operator raised 33 conflicts, all true positives as judged by the same shapes that define them, with no triples lost or fabricated and no SHACL violations admitted. The context-overlap baseline, counted per slot, detected the same 33 conflicts but asked 845 questions. A replay built from recorded production incidents covers 105 human alias repairs (93 after excluding 12 chained pairs) and 939 duplicate-value incidents. It reproduces a triple-level limit: different names for one entity remain invisible (0 of 93 alias repairs detected, matching 0 of 21 synthetic cases). In a study of evolving shape contracts, merging shape declarations first handles the tested cardinality changes, while datatype evolution exposes a detector blind spot caught by post-merge validation. An oracle that reads no shapes agrees with the shipped operator on the facts and history of all 23 reachable single-slot cases. Under wrong shapes, a missing bound loses data silently and a spurious one only adds questions. The supported claim is fewer human decisions with nothing silently lost, for cardinality conflicts in one deployment, not general merge correctness.",
+        "pageDescription": "Merging RDF serializations creates ordering conflicts and misses semantic ones. We describe and evaluate a three-way merge in which the schema defines a conflict: set algebra combines canonical triples, and a slot is contended only where a SHACL shape bounds its cardinality and both sides' changes cannot stand within that bound. Unbounded predicates union; contended slots go to a person. The same shapes graph validates the result. We do not claim the first three-way merge for RDF. Our contribution is an implementation in a production multi-agent store and an evaluation against a reimplementation of Quit Store's Context Merge overlap rule, which it extends rather than replaces, and six other strategies. Across five synthetic seeds, the shape-aware operator raised 33 conflicts, all true positives as judged by the same shapes that define them, with no triples lost or fabricated and no SHACL violations admitted. The context-overlap baseline, counted per slot, detected the same 33 conflicts but asked 845 questions. A replay built from recorded production incidents covers 105 human alias repairs (93 after excluding 12 chained pairs) and 939 duplicate-value incidents. It reproduces a triple-level limit: different names for one entity remain invisible (0 of 93 alias repairs detected, matching 0 of 21 synthetic cases). In a study of evolving shape contracts, merging shape declarations first handles the tested cardinality changes, while datatype evolution exposes a detector blind spot caught by post-merge validation. An oracle that reads no shapes agrees with the shipped operator on the facts and history of all 23 reachable single-slot cases. Under wrong shapes, a missing bound loses data silently and a spurious one only adds questions. The supported claim is fewer human decisions with nothing silently lost, for cardinality conflicts in one deployment, not general merge correctness.",
+        "matchedQueries": [
+          "AI agent",
+          "cs.DB",
+          "cs.AI",
+          "cs.SE",
+          "AI",
+          "AI safety"
+        ],
+        "googleScholarUrl": "https://scholar.google.com/scholar?q=Shape-Aware%20Three-Way%20Merge%20for%20RDF%20Knowledge%20Graphs%3A%20The%20schema%20defines%20the%20conflict%3A%20an%20implementation%20and%20evaluation",
+        "methodHint": "",
+        "datasetHint": "",
+        "readingAdvice": "值得浏览",
+        "score": 198,
+        "intro": "这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。",
+        "reason": "matched AI agent, matched AI safety, CS AI category, has PDF"
       },
       {
         "id": "arxiv:2611.34920v1",
@@ -1510,84 +1591,9 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "Bench",
         "datasetHint": "",
         "readingAdvice": "值得浏览",
-        "score": 205,
+        "score": 197,
         "intro": "这篇 arXiv 论文主要介绍了：面向科研文献综述的 RAG/Agent 方法，关注检索增强、引用依据和论文阅读流程。",
-        "reason": "fresh paper, matched AI agent, matched AI safety, CS AI category, has PDF"
-      },
-      {
-        "id": "arxiv:2611.34881v1",
-        "title": "Stranger Things: When Objects Appear Without Their Typical Neighbors",
-        "url": "https://arxiv.org/abs/2611.34881v1",
-        "pdfUrl": "https://arxiv.org/pdf/2611.34881v1",
-        "source": "arXiv",
-        "points": 0,
-        "comments": 0,
-        "authors": [
-          "Siddhartha Gairola",
-          "Jiahao Xie",
-          "Anna Kukleva",
-          "Francesco Locatello",
-          "Bernt Schiele"
-        ],
-        "categories": [
-          "cs.CV",
-          "cs.LG"
-        ],
-        "createdAt": "2026-11-25T18:39:28Z",
-        "updatedAt": "2026-11-25T18:39:28Z",
-        "abstract": "Visual context is a powerful cue for object recognition: scenes inform what, where, and at what scale objects are likely to appear. Yet over-reliance on context becomes a failure mode when models predict objects based on their typical neighbors rather than the objects' own visual features, which we call typicality bias. While extensively studied in the pre-Transformer era, it has often been assumed that architectural and scale improvements would naturally solve it, and a systematic diagnostic across the modern vision stack remains absent. We provide such a diagnostic framework. We measure typicality bias via normalized pointwise mutual information (NPMI) over object pairs, and introduce STRANGE-Bench (Synthetic Typicality-RANked Grounded Evaluation Benchmark): a photorealistic, layout-controlled benchmark spanning 17 sub-tiers from typical to never-co-occurring object pairs. Across five model families (specialist detectors, open-vocabulary detectors, self-supervised, vision-language, and multimodal large language models) and three recognition tasks (supervised detection, open-vocabulary detection, and classification), the bias is prevalent: gaps of 5-11 p.p. persist when objects appear outside their typical company, and do not consistently shrink with scale. To mitigate it, we turn to data augmentation: existing augmentations are designed for visual diversity, not for breaking co-occurrence shortcuts, and sample from the very distribution that produces typicality bias. We propose Anchor-Atypicality Sampling (AAS), a simple sampling rule for paste-based augmentations that uses the NPMI signal to tilt the training-time co-occurrence distribution toward atypical partners. AAS reduces the typicality gap by up to 1.6 p.p. on natural-image COCO splits and 23.0 p.p. on synthetic STRANGE-Bench across three model families, without sacrificing overall performance.",
-        "pageDescription": "Visual context is a powerful cue for object recognition: scenes inform what, where, and at what scale objects are likely to appear. Yet over-reliance on context becomes a failure mode when models predict objects based on their typical neighbors rather than the objects' own visual features, which we call typicality bias. While extensively studied in the pre-Transformer era, it has often been assumed that architectural and scale improvements would naturally solve it, and a systematic diagnostic across the modern vision stack remains absent. We provide such a diagnostic framework. We measure typicality bias via normalized pointwise mutual information (NPMI) over object pairs, and introduce STRANGE-Bench (Synthetic Typicality-RANked Grounded Evaluation Benchmark): a photorealistic, layout-controlled benchmark spanning 17 sub-tiers from typical to never-co-occurring object pairs. Across five model families (specialist detectors, open-vocabulary detectors, self-supervised, vision-language, and multimodal large language models) and three recognition tasks (supervised detection, open-vocabulary detection, and classification), the bias is prevalent: gaps of 5-11 p.p. persist when objects appear outside their typical company, and do not consistently shrink with scale. To mitigate it, we turn to data augmentation: existing augmentations are designed for visual diversity, not for breaking co-occurrence shortcuts, and sample from the very distribution that produces typicality bias. We propose Anchor-Atypicality Sampling (AAS), a simple sampling rule for paste-based augmentations that uses the NPMI signal to tilt the training-time co-occurrence distribution toward atypical partners. AAS reduces the typicality gap by up to 1.6 p.p. on natural-image COCO splits and 23.0 p.p. on synthetic STRANGE-Bench across three model families, without sacrificing overall performance.",
-        "matchedQueries": [
-          "LLM",
-          "cs.CV",
-          "cs.LG",
-          "machine learning",
-          "Multimodal",
-          "AI safety"
-        ],
-        "googleScholarUrl": "https://scholar.google.com/scholar?q=Stranger%20Things%3A%20When%20Objects%20Appear%20Without%20Their%20Typical%20Neighbors",
-        "methodHint": "Anchor-Atypicality Sampling",
-        "datasetHint": "",
-        "readingAdvice": "值得浏览",
-        "score": 205,
-        "intro": "这篇 arXiv 论文主要介绍了：多模态模型的训练与应用，关注视觉语言理解、跨模态推理和评测方法。",
-        "reason": "fresh paper, matched LLM, matched Multimodal, matched AI safety, CS AI category"
-      },
-      {
-        "id": "arxiv:2611.34870v1",
-        "title": "Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation",
-        "url": "https://arxiv.org/abs/2611.34870v1",
-        "pdfUrl": "https://arxiv.org/pdf/2611.34870v1",
-        "source": "arXiv",
-        "points": 0,
-        "comments": 0,
-        "authors": [
-          "Steve Brown"
-        ],
-        "categories": [
-          "cs.DB",
-          "cs.AI",
-          "cs.SE"
-        ],
-        "createdAt": "2026-11-25T18:34:46Z",
-        "updatedAt": "2026-11-25T18:34:46Z",
-        "abstract": "Merging RDF serializations creates ordering conflicts and misses semantic ones. We describe and evaluate a three-way merge in which the schema defines a conflict: set algebra combines canonical triples, and a slot is contended only where a SHACL shape bounds its cardinality and both sides' changes cannot stand within that bound. Unbounded predicates union; contended slots go to a person. The same shapes graph validates the result. We do not claim the first three-way merge for RDF. Our contribution is an implementation in a production multi-agent store and an evaluation against a reimplementation of Quit Store's Context Merge overlap rule, which it extends rather than replaces, and six other strategies. Across five synthetic seeds, the shape-aware operator raised 33 conflicts, all true positives as judged by the same shapes that define them, with no triples lost or fabricated and no SHACL violations admitted. The context-overlap baseline, counted per slot, detected the same 33 conflicts but asked 845 questions. A replay built from recorded production incidents covers 105 human alias repairs (93 after excluding 12 chained pairs) and 939 duplicate-value incidents. It reproduces a triple-level limit: different names for one entity remain invisible (0 of 93 alias repairs detected, matching 0 of 21 synthetic cases). In a study of evolving shape contracts, merging shape declarations first handles the tested cardinality changes, while datatype evolution exposes a detector blind spot caught by post-merge validation. An oracle that reads no shapes agrees with the shipped operator on the facts and history of all 23 reachable single-slot cases. Under wrong shapes, a missing bound loses data silently and a spurious one only adds questions. The supported claim is fewer human decisions with nothing silently lost, for cardinality conflicts in one deployment, not general merge correctness.",
-        "pageDescription": "Merging RDF serializations creates ordering conflicts and misses semantic ones. We describe and evaluate a three-way merge in which the schema defines a conflict: set algebra combines canonical triples, and a slot is contended only where a SHACL shape bounds its cardinality and both sides' changes cannot stand within that bound. Unbounded predicates union; contended slots go to a person. The same shapes graph validates the result. We do not claim the first three-way merge for RDF. Our contribution is an implementation in a production multi-agent store and an evaluation against a reimplementation of Quit Store's Context Merge overlap rule, which it extends rather than replaces, and six other strategies. Across five synthetic seeds, the shape-aware operator raised 33 conflicts, all true positives as judged by the same shapes that define them, with no triples lost or fabricated and no SHACL violations admitted. The context-overlap baseline, counted per slot, detected the same 33 conflicts but asked 845 questions. A replay built from recorded production incidents covers 105 human alias repairs (93 after excluding 12 chained pairs) and 939 duplicate-value incidents. It reproduces a triple-level limit: different names for one entity remain invisible (0 of 93 alias repairs detected, matching 0 of 21 synthetic cases). In a study of evolving shape contracts, merging shape declarations first handles the tested cardinality changes, while datatype evolution exposes a detector blind spot caught by post-merge validation. An oracle that reads no shapes agrees with the shipped operator on the facts and history of all 23 reachable single-slot cases. Under wrong shapes, a missing bound loses data silently and a spurious one only adds questions. The supported claim is fewer human decisions with nothing silently lost, for cardinality conflicts in one deployment, not general merge correctness.",
-        "matchedQueries": [
-          "AI agent",
-          "cs.DB",
-          "cs.AI",
-          "cs.SE",
-          "AI",
-          "AI safety"
-        ],
-        "googleScholarUrl": "https://scholar.google.com/scholar?q=Shape-Aware%20Three-Way%20Merge%20for%20RDF%20Knowledge%20Graphs%3A%20The%20schema%20defines%20the%20conflict%3A%20an%20implementation%20and%20evaluation",
-        "methodHint": "",
-        "datasetHint": "",
-        "readingAdvice": "值得浏览",
-        "score": 205,
-        "intro": "这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。",
-        "reason": "fresh paper, matched AI agent, matched AI safety, CS AI category, has PDF"
+        "reason": "matched AI agent, matched AI safety, CS AI category, has PDF"
       },
       {
         "id": "arxiv:2611.33497v1",
@@ -1622,7 +1628,7 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "Constraint-Aligned RAG",
         "datasetHint": "",
         "readingAdvice": "值得浏览",
-        "score": 205,
+        "score": 197,
         "intro": "这篇 arXiv 论文主要介绍了：面向科研文献综述的 RAG/Agent 方法，关注检索增强、引用依据和论文阅读流程。",
         "reason": "matched RAG, CS AI category, has PDF"
       },
@@ -1663,9 +1669,9 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "DRBench Pro",
         "datasetHint": "",
         "readingAdvice": "值得浏览",
-        "score": 204,
+        "score": 196,
         "intro": "这篇 arXiv 论文主要介绍了：面向科研文献综述的 RAG/Agent 方法，关注检索增强、引用依据和论文阅读流程。",
-        "reason": "fresh paper, matched AI agent, matched AI safety, CS AI category, has PDF"
+        "reason": "matched AI agent, matched AI safety, CS AI category, has PDF"
       },
       {
         "id": "arxiv:2611.34831v1",
@@ -1701,9 +1707,9 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "a targeted repair framework",
         "datasetHint": "",
         "readingAdvice": "值得浏览",
-        "score": 204,
+        "score": 196,
         "intro": "这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。",
-        "reason": "fresh paper, matched LLM, matched AI safety, CS AI category, has PDF"
+        "reason": "matched LLM, matched AI safety, CS AI category, has PDF"
       },
       {
         "id": "arxiv:2611.32938v1",
@@ -1741,7 +1747,7 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "Lembas",
         "datasetHint": "",
         "readingAdvice": "值得浏览",
-        "score": 202,
+        "score": 195,
         "intro": "这篇 arXiv 论文主要介绍了：面向科研文献综述的 RAG/Agent 方法，关注检索增强、引用依据和论文阅读流程。",
         "reason": "matched RAG, matched LLM, CS AI category, has PDF"
       },
@@ -1793,9 +1799,9 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "BOP-Refer",
         "datasetHint": "BOP",
         "readingAdvice": "值得浏览",
-        "score": 201,
+        "score": 193,
         "intro": "这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。",
-        "reason": "fresh paper, matched AI safety, CS AI category, has PDF"
+        "reason": "matched AI safety, CS AI category, has PDF"
       }
     ],
     "recommendations": [
@@ -1837,9 +1843,9 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "a novel application of",
         "datasetHint": "",
         "readingAdvice": "值得浏览",
-        "score": 214,
+        "score": 206,
         "intro": "这篇 arXiv 论文主要介绍了：面向科研文献综述的 RAG/Agent 方法，关注检索增强、引用依据和论文阅读流程。",
-        "reason": "fresh paper, matched RAG, matched AI safety, CS AI category, has PDF"
+        "reason": "matched RAG, matched AI safety, CS AI category, has PDF"
       },
       {
         "id": "arxiv:2611.34813v1",
@@ -1893,47 +1899,9 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "",
         "datasetHint": "",
         "readingAdvice": "值得浏览",
-        "score": 213,
+        "score": 205,
         "intro": "这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。",
-        "reason": "fresh paper, matched AI agent, CS AI category, has PDF"
-      },
-      {
-        "id": "arxiv:2611.34777v1",
-        "title": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
-        "url": "https://arxiv.org/abs/2611.34777v1",
-        "pdfUrl": "https://arxiv.org/pdf/2611.34777v1",
-        "source": "arXiv",
-        "points": 0,
-        "comments": 0,
-        "authors": [
-          "Haowen Hou",
-          "Yicheng Liu",
-          "Zhen Huang",
-          "Jiaqi Wang"
-        ],
-        "categories": [
-          "cs.LG",
-          "cs.AI",
-          "cs.CL"
-        ],
-        "createdAt": "2026-11-25T17:38:00Z",
-        "updatedAt": "2026-11-25T17:38:00Z",
-        "abstract": "Group-based reinforcement learning with verifiable rewards often yields all-fail groups on long-horizon agent tasks: every sampled trajectory receives zero reward, leaving group-relative methods without a reward-based policy gradient. A common remedy supplies complete solutions from a stronger model, but full trajectories are expensive and expose the learner to long off-policy histories. We introduce SPLICE, which constructs local training targets from failed current-policy trajectories online. For each all-fail group, a proposal model selects a splice point in a current-policy trajectory and generates several bounded options from that point. We estimate each option's value using repeated current-policy continuations, convert positive estimates into a return-weighted local target, and fit the current policy on the options. We evaluate SPLICE across two policy families on two long-horizon agent tasks, Software Engineering with SWE-bench Verified and Deep Research with BrowseComp-Plus. SPLICE outperforms GRPO and full-trajectory guidance baselines in all four settings, improving over GRPO by 2.8--9.8 percentage points. On initially failed SWE tasks, it raises GRPO's graduation rate by 10.8 percentage points. Further experiments show that SPLICE improves performance while reducing costly proposal-model computation.",
-        "pageDescription": "Group-based reinforcement learning with verifiable rewards often yields all-fail groups on long-horizon agent tasks: every sampled trajectory receives zero reward, leaving group-relative methods without a reward-based policy gradient. A common remedy supplies complete solutions from a stronger model, but full trajectories are expensive and expose the learner to long off-policy histories. We introduce SPLICE, which constructs local training targets from failed current-policy trajectories online. For each all-fail group, a proposal model selects a splice point in a current-policy trajectory and generates several bounded options from that point. We estimate each option's value using repeated current-policy continuations, convert positive estimates into a return-weighted local target, and fit the current policy on the options. We evaluate SPLICE across two policy families on two long-horizon agent tasks, Software Engineering with SWE-bench Verified and Deep Research with BrowseComp-Plus. SPLICE outperforms GRPO and full-trajectory guidance baselines in all four settings, improving over GRPO by 2.8--9.8 percentage points. On initially failed SWE tasks, it raises GRPO's graduation rate by 10.8 percentage points. Further experiments show that SPLICE improves performance while reducing costly proposal-model computation.",
-        "matchedQueries": [
-          "AI agent",
-          "cs.LG",
-          "cs.AI",
-          "cs.CL",
-          "AI"
-        ],
-        "googleScholarUrl": "https://scholar.google.com/scholar?q=When%20Every%20Rollout%20Fails%3A%20Splicing%20Learner-Conditioned%20Options%20into%20Long-Horizon%20Agent%20RL",
-        "methodHint": "SPLICE",
-        "datasetHint": "",
-        "readingAdvice": "值得浏览",
-        "score": 212,
-        "intro": "这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。",
-        "reason": "fresh paper, matched AI agent, CS AI category, has PDF"
+        "reason": "matched AI agent, CS AI category, has PDF"
       },
       {
         "id": "arxiv:2611.34928v1",
@@ -1974,9 +1942,47 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "Diverse Alternative Reasoning Traces",
         "datasetHint": "AIME",
         "readingAdvice": "值得浏览",
-        "score": 211,
+        "score": 204,
         "intro": "这篇 arXiv 论文主要介绍了：面向科研文献综述的 RAG/Agent 方法，关注检索增强、引用依据和论文阅读流程。",
-        "reason": "fresh paper, matched LLM, matched AI safety, CS AI category, has PDF"
+        "reason": "matched LLM, matched AI safety, CS AI category, has PDF"
+      },
+      {
+        "id": "arxiv:2611.34777v1",
+        "title": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
+        "url": "https://arxiv.org/abs/2611.34777v1",
+        "pdfUrl": "https://arxiv.org/pdf/2611.34777v1",
+        "source": "arXiv",
+        "points": 0,
+        "comments": 0,
+        "authors": [
+          "Haowen Hou",
+          "Yicheng Liu",
+          "Zhen Huang",
+          "Jiaqi Wang"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "createdAt": "2026-11-25T17:38:00Z",
+        "updatedAt": "2026-11-25T17:38:00Z",
+        "abstract": "Group-based reinforcement learning with verifiable rewards often yields all-fail groups on long-horizon agent tasks: every sampled trajectory receives zero reward, leaving group-relative methods without a reward-based policy gradient. A common remedy supplies complete solutions from a stronger model, but full trajectories are expensive and expose the learner to long off-policy histories. We introduce SPLICE, which constructs local training targets from failed current-policy trajectories online. For each all-fail group, a proposal model selects a splice point in a current-policy trajectory and generates several bounded options from that point. We estimate each option's value using repeated current-policy continuations, convert positive estimates into a return-weighted local target, and fit the current policy on the options. We evaluate SPLICE across two policy families on two long-horizon agent tasks, Software Engineering with SWE-bench Verified and Deep Research with BrowseComp-Plus. SPLICE outperforms GRPO and full-trajectory guidance baselines in all four settings, improving over GRPO by 2.8--9.8 percentage points. On initially failed SWE tasks, it raises GRPO's graduation rate by 10.8 percentage points. Further experiments show that SPLICE improves performance while reducing costly proposal-model computation.",
+        "pageDescription": "Group-based reinforcement learning with verifiable rewards often yields all-fail groups on long-horizon agent tasks: every sampled trajectory receives zero reward, leaving group-relative methods without a reward-based policy gradient. A common remedy supplies complete solutions from a stronger model, but full trajectories are expensive and expose the learner to long off-policy histories. We introduce SPLICE, which constructs local training targets from failed current-policy trajectories online. For each all-fail group, a proposal model selects a splice point in a current-policy trajectory and generates several bounded options from that point. We estimate each option's value using repeated current-policy continuations, convert positive estimates into a return-weighted local target, and fit the current policy on the options. We evaluate SPLICE across two policy families on two long-horizon agent tasks, Software Engineering with SWE-bench Verified and Deep Research with BrowseComp-Plus. SPLICE outperforms GRPO and full-trajectory guidance baselines in all four settings, improving over GRPO by 2.8--9.8 percentage points. On initially failed SWE tasks, it raises GRPO's graduation rate by 10.8 percentage points. Further experiments show that SPLICE improves performance while reducing costly proposal-model computation.",
+        "matchedQueries": [
+          "AI agent",
+          "cs.LG",
+          "cs.AI",
+          "cs.CL",
+          "AI"
+        ],
+        "googleScholarUrl": "https://scholar.google.com/scholar?q=When%20Every%20Rollout%20Fails%3A%20Splicing%20Learner-Conditioned%20Options%20into%20Long-Horizon%20Agent%20RL",
+        "methodHint": "SPLICE",
+        "datasetHint": "",
+        "readingAdvice": "值得浏览",
+        "score": 204,
+        "intro": "这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。",
+        "reason": "matched AI agent, CS AI category, has PDF"
       },
       {
         "id": "arxiv:2611.34935v1",
@@ -2016,9 +2022,9 @@ window.AGENTS_RADAR_LITE = {
         "methodHint": "",
         "datasetHint": "",
         "readingAdvice": "值得浏览",
-        "score": 208,
+        "score": 200,
         "intro": "这篇 arXiv 论文主要介绍了：多模态模型的训练与应用，关注视觉语言理解、跨模态推理和评测方法。",
-        "reason": "fresh paper, matched LLM, matched Multimodal, CS AI category, has PDF"
+        "reason": "matched LLM, matched Multimodal, CS AI category, has PDF"
       }
     ]
   },
@@ -2028,7 +2034,7 @@ window.AGENTS_RADAR_LITE = {
       "url": "https://github.com/trending",
       "status": "ok (16 parsed)",
       "found": 16,
-      "observedAt": "2026-11-28T08:19:23.823Z",
+      "observedAt": "2026-11-29T07:52:20.261Z",
       "kept": 16
     },
     {
@@ -2036,7 +2042,7 @@ window.AGENTS_RADAR_LITE = {
       "url": "https://news.ycombinator.com/",
       "status": "ok (30 parsed)",
       "found": 30,
-      "observedAt": "2026-11-28T08:19:26.921Z",
+      "observedAt": "2026-11-29T07:52:23.013Z",
       "kept": 30
     },
     {
@@ -2044,23 +2050,23 @@ window.AGENTS_RADAR_LITE = {
       "url": "https://huggingface.co/papers",
       "status": "ok (22 parsed)",
       "found": 22,
-      "observedAt": "2026-11-28T08:19:28.605Z",
+      "observedAt": "2026-11-29T07:52:24.605Z",
       "kept": 22
     },
     {
       "name": "QbitAI",
       "url": "https://www.qbitai.com/feed",
-      "status": "unreachable: fetch failed",
-      "found": 0,
-      "observedAt": "2026-11-28T08:19:30.371Z",
-      "kept": 0
+      "status": "ok (10 parsed)",
+      "found": 10,
+      "observedAt": "2026-11-29T07:52:26.347Z",
+      "kept": 10
     },
     {
       "name": "Solidot",
       "url": "https://www.solidot.org/index.rss",
       "status": "ok (20 parsed)",
       "found": 20,
-      "observedAt": "2026-11-28T08:19:34.876Z",
+      "observedAt": "2026-11-29T07:52:29.515Z",
       "kept": 20
     },
     {
@@ -2068,7 +2074,7 @@ window.AGENTS_RADAR_LITE = {
       "url": "https://papers.cool/arxiv/cs.CL/feed",
       "status": "ok (116 parsed)",
       "found": 116,
-      "observedAt": "2026-11-28T08:19:37.436Z",
+      "observedAt": "2026-11-29T07:52:32.694Z",
       "kept": 116
     }
   ],
@@ -2076,17 +2082,17 @@ window.AGENTS_RADAR_LITE = {
     {
       "source": "GitHub",
       "count": 8,
-      "momentum": null
+      "momentum": 0.038
     },
     {
       "source": "Hacker News",
       "count": 6,
-      "momentum": 0.062
+      "momentum": 0.014
     },
     {
       "source": "GitHub Trending",
       "count": 6,
-      "momentum": 0.233
+      "momentum": -0.033
     },
     {
       "source": "Semantic Scholar",
@@ -2104,20 +2110,19 @@ window.AGENTS_RADAR_LITE = {
       "momentum": 0
     },
     {
+      "source": "QbitAI",
+      "count": 1,
+      "momentum": 0
+    },
+    {
       "source": "papers.cool",
       "count": 1,
       "momentum": 0.005
-    },
-    {
-      "source": "Solidot",
-      "count": 1,
-      "momentum": 0.01
     }
   ],
   "diagnostics": {
     "errors": [],
     "warnings": [
-      "GitHub: ai-coding: HTTP 403",
       "Semantic Scholar: LLM: HTTP 429",
       "Semantic Scholar: RAG: HTTP 429",
       "Semantic Scholar: AI coding: HTTP 429",
