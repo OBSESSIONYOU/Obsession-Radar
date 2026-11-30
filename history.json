@@ -1,125 +1,8 @@
 {
-  "generatedAt": "2026-11-29T07:52:37.891Z",
+  "generatedAt": "2026-11-30T08:54:11.668Z",
   "retentionDays": 30,
   "timezone": "Asia/Shanghai",
   "days": [
-    {
-      "date": "2026-10-30",
-      "generatedAt": "2026-10-30T06:19:07.231Z",
-      "totalFetched": 493,
-      "uniqueCount": 413,
-      "recommendations": [
-        {
-          "title": "Patrick Stewart has died",
-          "url": "https://www.nytimes.com/2026/10/29/arts/television/patrick-stewart-dead.html",
-          "source": "Hacker News",
-          "score": 4545,
-          "points": 2715
-        },
-        {
-          "title": "Binance-hacker-1029 – $5.6B stolen from Binance",
-          "url": "https://arkm.com/explorer/entity/21a94755-f604-45e5-9501-6542e23005e8",
-          "source": "Hacker News",
-          "score": 2776,
-          "points": 1055
-        },
-        {
-          "title": "We're releasing the weights of Mistral Large 4",
-          "url": "https://mistral.ai/news/mistral-large-4-oss/",
-          "source": "Hacker News",
-          "score": 2423,
-          "points": 1319
-        },
-        {
-          "title": "If IPv4 were land",
-          "url": "https://iptrust.co/blog/if-ipv4-were-land",
-          "source": "Hacker News",
-          "score": 1195,
-          "points": 262
-        },
-        {
-          "title": "LLM Voice",
-          "url": "https://martinfowler.com/bliki/LLM-Voice.html",
-          "source": "Hacker News",
-          "score": 1029,
-          "points": 410
-        }
-      ],
-      "paperRecommendations": [
-        {
-          "title": "VeriCUA: Verification as Agentic Exploration for Computer-Using Agents",
-          "url": "https://arxiv.org/abs/2610.40578v1",
-          "source": "arXiv",
-          "score": 230
-        },
-        {
-          "title": "TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races",
-          "url": "https://arxiv.org/abs/2610.40613v1",
-          "source": "arXiv",
-          "score": 222
-        },
-        {
-          "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents",
-          "url": "https://arxiv.org/abs/2610.40565v1",
-          "source": "arXiv",
-          "score": 222
-        },
-        {
-          "title": "On the Fundamental Limits of Prefill-Based Decoding Length Prediction",
-          "url": "https://arxiv.org/abs/2610.40541v1",
-          "source": "arXiv",
-          "score": 222
-        },
-        {
-          "title": "When to Assist and What to Suggest: Joint Gating and Memory-Grounded Hint Generation in One Compact Decoder",
-          "url": "https://arxiv.org/abs/2610.40611v1",
-          "source": "arXiv",
-          "score": 221
-        }
-      ],
-      "sourceMix": {
-        "Hacker News": 8,
-        "GitHub Trending": 6,
-        "GitHub": 8,
-        "arXiv": 3,
-        "HF Papers": 2,
-        "QbitAI": 1,
-        "Solidot": 1,
-        "papers.cool": 1
-      },
-      "coverage": [
-        {
-          "name": "GitHub Trending",
-          "status": "ok (11 parsed)",
-          "found": 11
-        },
-        {
-          "name": "HN Front Page",
-          "status": "ok (30 parsed)",
-          "found": 30
-        },
-        {
-          "name": "HF Daily Papers",
-          "status": "ok (19 parsed)",
-          "found": 19
-        },
-        {
-          "name": "QbitAI",
-          "status": "ok (10 parsed)",
-          "found": 10
-        },
-        {
-          "name": "Solidot",
-          "status": "ok (20 parsed)",
-          "found": 20
-        },
-        {
-          "name": "papers.cool",
-          "status": "ok (108 parsed)",
-          "found": 108
-        }
-      ]
-    },
     {
       "date": "2026-10-31",
       "generatedAt": "2026-10-31T06:10:31.773Z",
@@ -3498,6 +3381,123 @@
           "name": "QbitAI",
           "status": "unreachable: fetch failed",
           "found": 0
+        },
+        {
+          "name": "Solidot",
+          "status": "ok (20 parsed)",
+          "found": 20
+        },
+        {
+          "name": "papers.cool",
+          "status": "ok (116 parsed)",
+          "found": 116
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "generatedAt": "2026-11-29T07:52:37.736Z",
+      "totalFetched": 496,
+      "uniqueCount": 423,
+      "recommendations": [
+        {
+          "title": "Audible removes download option for purchased audiobooks",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "source": "Hacker News",
+          "score": 2671,
+          "points": 1300
+        },
+        {
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "source": "Hacker News",
+          "score": 2053,
+          "points": 962
+        },
+        {
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "source": "Hacker News",
+          "score": 1723,
+          "points": 799
+        },
+        {
+          "title": "Gmail \"Send as\" ends January 2027",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "source": "Hacker News",
+          "score": 1010,
+          "points": 394
+        },
+        {
+          "title": "The importance of understanding what the fuck is going on",
+          "url": "https://blog.jsbarretto.com/post/understanding",
+          "source": "Hacker News",
+          "score": 882,
+          "points": 326
+        }
+      ],
+      "paperRecommendations": [
+        {
+          "title": "Enhancing Maritime Domain Awareness using Latent Space Representations",
+          "url": "https://arxiv.org/abs/2611.34899v1",
+          "source": "arXiv",
+          "score": 206
+        },
+        {
+          "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+          "url": "https://arxiv.org/abs/2611.34813v1",
+          "source": "arXiv",
+          "score": 205
+        },
+        {
+          "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+          "url": "https://arxiv.org/abs/2611.34928v1",
+          "source": "arXiv",
+          "score": 204
+        },
+        {
+          "title": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
+          "url": "https://arxiv.org/abs/2611.34777v1",
+          "source": "arXiv",
+          "score": 204
+        },
+        {
+          "title": "Can image generation help visual reasoning? An empirical study",
+          "url": "https://arxiv.org/abs/2611.34935v1",
+          "source": "arXiv",
+          "score": 200
+        }
+      ],
+      "sourceMix": {
+        "Hacker News": 6,
+        "GitHub Trending": 6,
+        "GitHub": 8,
+        "Semantic Scholar": 3,
+        "HF Papers": 2,
+        "arXiv": 3,
+        "QbitAI": 1,
+        "papers.cool": 1
+      },
+      "coverage": [
+        {
+          "name": "GitHub Trending",
+          "status": "ok (16 parsed)",
+          "found": 16
+        },
+        {
+          "name": "HN Front Page",
+          "status": "ok (30 parsed)",
+          "found": 30
+        },
+        {
+          "name": "HF Daily Papers",
+          "status": "ok (22 parsed)",
+          "found": 22
+        },
+        {
+          "name": "QbitAI",
+          "status": "ok (10 parsed)",
+          "found": 10
         },
         {
           "name": "Solidot",
