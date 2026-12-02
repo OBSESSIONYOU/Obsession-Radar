@@ -1,125 +1,8 @@
 {
-  "generatedAt": "2026-12-01T16:31:59.346Z",
+  "generatedAt": "2026-12-02T21:56:44.745Z",
   "retentionDays": 30,
   "timezone": "Asia/Shanghai",
   "days": [
-    {
-      "date": "2026-11-01",
-      "generatedAt": "2026-11-01T06:42:17.757Z",
-      "totalFetched": 516,
-      "uniqueCount": 453,
-      "recommendations": [
-        {
-          "title": "HackerTube: YouTube built from videos recommended by HN",
-          "url": "https://karpathy.bearblog.dev/hacker-tube/",
-          "source": "Hacker News",
-          "score": 2011,
-          "points": 1052
-        },
-        {
-          "title": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8",
-          "url": "https://atlasum.net/blog/cve-2026-98432-linux-ipv4-tcp-uaf",
-          "source": "Hacker News",
-          "score": 1052,
-          "points": 449
-        },
-        {
-          "title": "Anthropic blocks users for anything touching training larger models",
-          "url": "https://twitter.com/jiahaoshao1/status/2116475922190922088",
-          "source": "Hacker News",
-          "score": 802,
-          "points": 300
-        },
-        {
-          "title": "Do the math: How we took over ChatGPT accounts",
-          "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai",
-          "source": "Hacker News",
-          "score": 791,
-          "points": 318
-        },
-        {
-          "title": "Do the math: How we took over ChatGPT accounts",
-          "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai",
-          "source": "Hacker News",
-          "score": 777,
-          "points": 318
-        }
-      ],
-      "paperRecommendations": [
-        {
-          "title": "VeriCUA: Verification as Agentic Exploration for Computer-Using Agents",
-          "url": "https://arxiv.org/abs/2610.40578v1",
-          "source": "arXiv",
-          "score": 214
-        },
-        {
-          "title": "TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races",
-          "url": "https://arxiv.org/abs/2610.40613v1",
-          "source": "arXiv",
-          "score": 206
-        },
-        {
-          "title": "Gym-Anything for Robotics: Scaling physical simulations with digital agents",
-          "url": "https://arxiv.org/abs/2610.40565v1",
-          "source": "arXiv",
-          "score": 206
-        },
-        {
-          "title": "On the Fundamental Limits of Prefill-Based Decoding Length Prediction",
-          "url": "https://arxiv.org/abs/2610.40541v1",
-          "source": "arXiv",
-          "score": 206
-        },
-        {
-          "title": "When to Assist and What to Suggest: Joint Gating and Memory-Grounded Hint Generation in One Compact Decoder",
-          "url": "https://arxiv.org/abs/2610.40611v1",
-          "source": "arXiv",
-          "score": 205
-        }
-      ],
-      "sourceMix": {
-        "Hacker News": 8,
-        "GitHub Trending": 6,
-        "GitHub": 8,
-        "arXiv": 3,
-        "HF Papers": 2,
-        "QbitAI": 1,
-        "papers.cool": 1,
-        "Solidot": 1
-      },
-      "coverage": [
-        {
-          "name": "GitHub Trending",
-          "status": "ok (14 parsed)",
-          "found": 14
-        },
-        {
-          "name": "HN Front Page",
-          "status": "ok (30 parsed)",
-          "found": 30
-        },
-        {
-          "name": "HF Daily Papers",
-          "status": "ok (39 parsed)",
-          "found": 39
-        },
-        {
-          "name": "QbitAI",
-          "status": "ok (10 parsed)",
-          "found": 10
-        },
-        {
-          "name": "Solidot",
-          "status": "ok (20 parsed)",
-          "found": 20
-        },
-        {
-          "name": "papers.cool",
-          "status": "ok (175 parsed)",
-          "found": 175
-        }
-      ]
-    },
     {
       "date": "2026-11-02",
       "generatedAt": "2026-11-02T06:40:32.225Z",
@@ -3507,6 +3390,123 @@
           "name": "papers.cool",
           "status": "ok (188 parsed)",
           "found": 188
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "generatedAt": "2026-12-01T16:31:59.106Z",
+      "totalFetched": 720,
+      "uniqueCount": 631,
+      "recommendations": [
+        {
+          "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+          "url": "https://www.semanticscholar.org/paper/a8ca46b171467ceb2d7652fbfb67fe701ad86092",
+          "source": "Semantic Scholar",
+          "score": 39662,
+          "points": 26735
+        },
+        {
+          "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models",
+          "url": "https://www.semanticscholar.org/paper/1b6e810ce0afd0dd093f789d2b2742d047e316d5",
+          "source": "Semantic Scholar",
+          "score": 31868,
+          "points": 24507
+        },
+        {
+          "title": "Evaluating Large Language Models Trained on Code",
+          "url": "https://www.semanticscholar.org/paper/acbdbf49f9bc3f151b93d9ca9a06009f4f6eb269",
+          "source": "Semantic Scholar",
+          "score": 19805,
+          "points": 13106
+        },
+        {
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://cirg.org/statements/1/",
+          "source": "Hacker News",
+          "score": 1871,
+          "points": 756
+        },
+        {
+          "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+          "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+          "source": "Hacker News",
+          "score": 1805,
+          "points": 602
+        }
+      ],
+      "paperRecommendations": [
+        {
+          "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+          "url": "https://arxiv.org/abs/2611.41906v1",
+          "source": "arXiv",
+          "score": 227
+        },
+        {
+          "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+          "url": "https://arxiv.org/abs/2611.41696v1",
+          "source": "arXiv",
+          "score": 226
+        },
+        {
+          "title": "SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction",
+          "url": "https://arxiv.org/abs/2611.40353v1",
+          "source": "arXiv",
+          "score": 221
+        },
+        {
+          "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+          "url": "https://arxiv.org/abs/2611.41807v1",
+          "source": "arXiv",
+          "score": 219
+        },
+        {
+          "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+          "url": "https://arxiv.org/abs/2611.41874v1",
+          "source": "arXiv",
+          "score": 218
+        }
+      ],
+      "sourceMix": {
+        "Semantic Scholar": 3,
+        "Hacker News": 6,
+        "GitHub Trending": 6,
+        "GitHub": 8,
+        "HF Papers": 2,
+        "arXiv": 3,
+        "QbitAI": 1,
+        "papers.cool": 1
+      },
+      "coverage": [
+        {
+          "name": "GitHub Trending",
+          "status": "ok (16 parsed)",
+          "found": 16
+        },
+        {
+          "name": "HN Front Page",
+          "status": "ok (30 parsed)",
+          "found": 30
+        },
+        {
+          "name": "HF Daily Papers",
+          "status": "ok (84 parsed)",
+          "found": 84
+        },
+        {
+          "name": "QbitAI",
+          "status": "ok (10 parsed)",
+          "found": 10
+        },
+        {
+          "name": "Solidot",
+          "status": "ok (20 parsed)",
+          "found": 20
+        },
+        {
+          "name": "papers.cool",
+          "status": "ok (220 parsed)",
+          "found": 220
         }
       ]
     }
