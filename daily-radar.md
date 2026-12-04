@@ -1,173 +1,172 @@
 # Obsession Radar
 
-Generated: 2026-12-02T21:56:44.512Z
-Fetched: 583 links | Unique: 510 | Candidates: 30
+Generated: 2026-12-04T01:23:35.081Z
+Fetched: 492 links | Unique: 429 | Candidates: 30
 
 ## Top 5 Recommendations
 
-1. [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
-   - 内容介绍：这篇来自 nsa.gov 的帖子主要介绍了：NSA advises immediate transition to post-quantum cryptography相关内容，聚焦front page相关背景、功能和讨论点。
-   - Score: 3346 | Points: 1294 | Comments: 755
-   - Why: high HN points, active discussion, fresh today
-   - HN: https://news.ycombinator.com/item?id=50730738
-
-2. [Fortnite is now available on Linux through Proton](https://twitter.com/FortniteStatus/status/2128130519758234032)
-   - 内容介绍：这篇来自 twitter.com 的帖子主要介绍了：Fortnite is now available on Linux through Proton相关内容，聚焦front page相关背景、功能和讨论点。
-   - Score: 1940 | Points: 842 | Comments: 388
+1. [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
+   - 内容介绍：这篇来自 blog.cloudflare.com 的帖子主要介绍了：Cloudflare will be fully post-quantum in 2027相关内容，聚焦front page相关背景、功能和讨论点。
+   - Score: 1869 | Points: 753 | Comments: 404
    - Why: high HN points, active discussion
-   - HN: https://news.ycombinator.com/item?id=50728302
+   - HN: https://news.ycombinator.com/item?id=50744609
 
-3. [Nvidia Partners with SpaceX to Launch Datacenters into Space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880)
-   - 内容介绍：这篇来自 nextplatform.com 的帖子主要介绍了：Nvidia Partners with SpaceX to Launch Datacenters into Space相关内容，聚焦front page相关背景、功能和讨论点。
-   - Score: 1656 | Points: 200 | Comments: 575
-   - Why: high HN points, active discussion, fresh today
-   - HN: https://news.ycombinator.com/item?id=50730556
-
-4. [Ask HN: Who wants to be hired? (December 2026)](https://news.ycombinator.com/item?id=50716605)
-   - 内容介绍：这篇来自 news.ycombinator.com 的帖子主要介绍了：Who wants to be hired? (December 2026)相关内容，聚焦front page相关背景、功能和讨论点。
-   - Score: 1090 | Points: 65 | Comments: 417
-   - Why: active discussion
-   - HN: https://news.ycombinator.com/item?id=50716605
-
-5. [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/)
-   - 内容介绍：这篇来自 deepmind.google 的帖子主要介绍了：CellGemma – Model built to help accelerate discovery of new cancer therapies相关内容，聚焦front page相关背景、功能和讨论点。
-   - Score: 927 | Points: 552 | Comments: 108
+2. [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)
+   - 内容介绍：这篇来自 sebastianraschka.com 的帖子主要介绍了：How Far Behind Are Open-Weight Models?相关内容，聚焦front page相关背景、功能和讨论点。
+   - Score: 1615 | Points: 503 | Comments: 415
    - Why: high HN points, active discussion
-   - HN: https://news.ycombinator.com/item?id=50726701
+   - HN: https://news.ycombinator.com/item?id=50748168
+
+3. [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/)
+   - 内容介绍：这篇来自 openai.com 的帖子主要介绍了：Joint statement on transition to post-quantum cryptography相关内容，聚焦OpenAI相关背景、功能和讨论点。
+   - Score: 1572 | Points: 460 | Comments: 427
+   - Why: high HN points, active discussion
+   - HN: https://news.ycombinator.com/item?id=50740554
+
+4. [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
+   - 内容介绍：这篇来自 openeurollm.eu 的帖子主要介绍了：Prelude 9B open European model相关内容，聚焦front page相关背景、功能和讨论点。
+   - Score: 1446 | Points: 805 | Comments: 199
+   - Why: high HN points, active discussion, fresh today
+   - HN: https://news.ycombinator.com/item?id=50749376
+
+5. [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
+   - 内容介绍：这篇来自 superlogical.com 的帖子主要介绍了：Rex is now available to everyone相关内容，聚焦front page相关背景、功能和讨论点。
+   - Score: 1303 | Points: 616 | Comments: 230
+   - Why: high HN points, active discussion
+   - HN: https://news.ycombinator.com/item?id=50749139
 
 ## 30-Link Candidate Pool
 
-1. [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) - 3346 pts
-   - 内容介绍：这篇来自 nsa.gov 的帖子主要介绍了：NSA advises immediate transition to post-quantum cryptography相关内容，聚焦front page相关背景、功能和讨论点。
-2. [Fortnite is now available on Linux through Proton](https://twitter.com/FortniteStatus/status/2128130519758234032) - 1940 pts
-   - 内容介绍：这篇来自 twitter.com 的帖子主要介绍了：Fortnite is now available on Linux through Proton相关内容，聚焦front page相关背景、功能和讨论点。
-3. [Nvidia Partners with SpaceX to Launch Datacenters into Space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) - 1656 pts
-   - 内容介绍：这篇来自 nextplatform.com 的帖子主要介绍了：Nvidia Partners with SpaceX to Launch Datacenters into Space相关内容，聚焦front page相关背景、功能和讨论点。
-4. [Ask HN: Who wants to be hired? (December 2026)](https://news.ycombinator.com/item?id=50716605) - 1090 pts
-   - 内容介绍：这篇来自 news.ycombinator.com 的帖子主要介绍了：Who wants to be hired? (December 2026)相关内容，聚焦front page相关背景、功能和讨论点。
-5. [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/) - 927 pts
-   - 内容介绍：这篇来自 deepmind.google 的帖子主要介绍了：CellGemma – Model built to help accelerate discovery of new cancer therapies相关内容，聚焦front page相关背景、功能和讨论点。
-6. [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me) - 810 pts
-   - 内容介绍：这篇来自 marcarea.com 的帖子主要介绍了：The end of freelance web development相关内容，聚焦front page、人工智能相关背景、功能和讨论点。
-7. [obra/superpowers](https://github.com/obra/superpowers) - 641 pts
+1. [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) - 1869 pts
+   - 内容介绍：这篇来自 blog.cloudflare.com 的帖子主要介绍了：Cloudflare will be fully post-quantum in 2027相关内容，聚焦front page相关背景、功能和讨论点。
+2. [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) - 1615 pts
+   - 内容介绍：这篇来自 sebastianraschka.com 的帖子主要介绍了：How Far Behind Are Open-Weight Models?相关内容，聚焦front page相关背景、功能和讨论点。
+3. [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) - 1572 pts
+   - 内容介绍：这篇来自 openai.com 的帖子主要介绍了：Joint statement on transition to post-quantum cryptography相关内容，聚焦OpenAI相关背景、功能和讨论点。
+4. [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) - 1446 pts
+   - 内容介绍：这篇来自 openeurollm.eu 的帖子主要介绍了：Prelude 9B open European model相关内容，聚焦front page相关背景、功能和讨论点。
+5. [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) - 1303 pts
+   - 内容介绍：这篇来自 superlogical.com 的帖子主要介绍了：Rex is now available to everyone相关内容，聚焦front page相关背景、功能和讨论点。
+6. [MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model](https://github.com/MiniMax-AI/MiniMax-M4) - 860 pts
+   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model相关内容，聚焦front page、人工智能相关背景、功能和讨论点。
+7. [obra/superpowers](https://github.com/obra/superpowers) - 639 pts
    - 内容介绍：这篇来自 github.com 的帖子主要介绍了：obra/superpowers相关内容，聚焦trending、AI Agent相关背景、功能和讨论点。
-8. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - 618 pts
+8. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - 622 pts
    - 内容介绍：这篇来自 github.com 的帖子主要介绍了：firecrawl/firecrawl相关内容，聚焦trending、AI Agent相关背景、功能和讨论点。
-9. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) - 617 pts
+9. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) - 616 pts
    - 内容介绍：这篇来自 github.com 的帖子主要介绍了：cathrynlavery/diagram-design相关内容，讨论 AI 编程工具的使用体验、限制和工作流变化。
-10. [Ask HN: Who is hiring? (December 2026)](https://news.ycombinator.com/item?id=50716606) - 612 pts
-   - 内容介绍：这篇来自 news.ycombinator.com 的帖子主要介绍了：Who is hiring? (December 2026)相关内容，聚焦front page相关背景、功能和讨论点。
-11. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) - 603 pts
+10. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) - 603 pts
    - 内容介绍：这篇来自 github.com 的帖子主要介绍了：mvanhorn/last30days-skill相关内容，聚焦trending、人工智能、AI Agent相关背景、功能和讨论点。
-12. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) - 599 pts
+11. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) - 597 pts
    - 内容介绍：这篇来自 github.com 的帖子主要介绍了：elementalsouls/Claude-BugHunter相关内容，说明复现现象、影响范围和排查线索。
-13. [jingyaogong/minimind](https://github.com/jingyaogong/minimind) - 585 pts
+12. [jingyaogong/minimind](https://github.com/jingyaogong/minimind) - 583 pts
    - 内容介绍：这篇来自 github.com 的帖子主要介绍了：jingyaogong/minimind相关内容，聚焦trending、大语言模型相关背景、功能和讨论点。
-14. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) - 580 pts
-   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：HKUDS/CLI-Anything相关内容，聚焦trending、AI Agent相关背景、功能和讨论点。
-15. [morluto/rea](https://github.com/morluto/rea) - 512 pts
-   - 内容介绍：这个 GitHub 项目主要介绍了：围绕 MCP 生态的开源项目，关注工具接入、上下文协议和 agent 集成。
-16. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - 493 pts
+13. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - 493 pts
    - 内容介绍：这个 GitHub 项目主要介绍了：面向 AI 编程的开源项目，关注代码生成、开发工作流和工程自动化。
-17. [n8n-io/n8n](https://github.com/n8n-io/n8n) - 489 pts
+14. [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - 483 pts
    - 内容介绍：这个 GitHub 项目主要介绍了：围绕 MCP 生态的开源项目，关注工具接入、上下文协议和 agent 集成。
-18. [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - 483 pts
+15. [huggingface/transformers](https://github.com/huggingface/transformers) - 478 pts
+   - 内容介绍：这个 GitHub 项目主要介绍了：大语言模型相关开源项目，关注模型应用、推理能力和工程落地。
+16. [ollama/ollama](https://github.com/ollama/ollama) - 474 pts
+   - 内容介绍：这个 GitHub 项目主要介绍了：大语言模型相关开源项目，关注模型应用、推理能力和工程落地。
+17. [langgenius/dify](https://github.com/langgenius/dify) - 474 pts
+   - 内容介绍：这个 GitHub 项目主要介绍了：面向 RAG 的开源工具，关注向量检索、知识库接入和工程集成。
+18. [open-webui/open-webui](https://github.com/open-webui/open-webui) - 472 pts
+   - 内容介绍：这个 GitHub 项目主要介绍了：面向 RAG 的开源工具，关注向量检索、知识库接入和工程集成。
+19. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - 470 pts
    - 内容介绍：这个 GitHub 项目主要介绍了：面向 AI Agent 的开源框架，关注任务编排、工具调用和自动化执行。
-19. [huggingface/transformers](https://github.com/huggingface/transformers) - 478 pts
-   - 内容介绍：这个 GitHub 项目主要介绍了：大语言模型相关开源项目，关注模型应用、推理能力和工程落地。
-20. [langgenius/dify](https://github.com/langgenius/dify) - 474 pts
+20. [langchain-ai/langchain](https://github.com/langchain-ai/langchain) - 468 pts
    - 内容介绍：这个 GitHub 项目主要介绍了：面向 RAG 的开源工具，关注向量检索、知识库接入和工程集成。
-21. [ollama/ollama](https://github.com/ollama/ollama) - 473 pts
-   - 内容介绍：这个 GitHub 项目主要介绍了：大语言模型相关开源项目，关注模型应用、推理能力和工程落地。
-22. [open-webui/open-webui](https://github.com/open-webui/open-webui) - 472 pts
-   - 内容介绍：这个 GitHub 项目主要介绍了：面向 RAG 的开源工具，关注向量检索、知识库接入和工程集成。
-23. [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442) - 216 pts
-   - 内容介绍：这篇来自 huggingface.co 的帖子主要介绍了：Freehand: The Bitter Lesson Comes to Agent Harnesses相关内容，聚焦HF daily、人工智能、AI Agent、提示词工程相关背景、功能和讨论点。
-24. [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://huggingface.co/papers/2612.02428) - 164 pts
-   - 内容介绍：这篇来自 huggingface.co 的帖子主要介绍了：Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond相关内容，涵盖视频帧提取、转录、本地运行和多模态理解。
-25. [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442v1) - 154 pts
-   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：Freehand: The Bitter Lesson Comes to Agent Harnesses相关内容，关注成本结构、定价策略和实际落地收益。
-26. [The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice](https://arxiv.org/abs/2612.02409v1) - 140 pts
-   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：Anthropic 对模型蒸馏的态度及其行业讽刺点，聚焦大语言模型、cs.AI、cs.CL、cs.CY、cs.LG、人工智能、AI Agent、提示词工程、Gemini、AI 安全相关背景、功能和讨论点。
-27. [Who Drew That Pixel? Fine-Grained Visual Attribution for Image-to-Code Generation and Editing](https://arxiv.org/abs/2612.00307v1) - 112 pts
-   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：Who Drew That Pixel? Fine-Grained Visual Attribution for Image-to-Code Generation and Editing相关内容，讨论 AI 编程工具的使用体验、限制和工作流变化。
-28. [亚马逊发布其首个开放权重模型 Ergo](https://www.solidot.org/story?sid=86048) - 73 pts
-   - 内容介绍：这篇来自 solidot.org 的帖子主要介绍了：亚马逊发布其首个开放权重模型 Ergo相关内容，聚焦人工智能、OpenAI、Anthropic、Claude相关背景、功能和讨论点。
-29. [刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了](https://www.qbitai.com/2026/12/514404.html) - 71 pts
-   - 内容介绍：这篇来自 qbitai.com 的帖子主要介绍了：刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了相关内容，聚焦资讯、首页轮播、AWS、DeepSeek相关背景、功能和讨论点。
-30. [Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression](https://arxiv.org/abs/2612.00550) - 56 pts
-   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression相关内容，聚焦papers.cool、AI Agent、提示词工程、DeepSeek相关背景、功能和讨论点。
+21. [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://huggingface.co/papers/2612.04362) - 240 pts
+   - 内容介绍：这篇来自 huggingface.co 的帖子主要介绍了：EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments相关内容，聚焦HF daily、人工智能相关背景、功能和讨论点。
+22. [PROV-AGENT: Unified Provenance for Tracking AI Agent Interactions in Agentic Workflows](https://www.semanticscholar.org/paper/8aee282cc6fd93cc7ef2abfc36b7d80d82f9edb8) - 199 pts
+   - 内容介绍：这篇来自 semanticscholar.org 的帖子主要介绍了：MCP 云服务 Manufact 以及 MCP 应用生产化，聚焦 MCP 服务部署、测试、监控和商店发布。
+23. [Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://huggingface.co/papers/2612.03216) - 133 pts
+   - 内容介绍：这篇来自 huggingface.co 的帖子主要介绍了：Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model相关内容，聚焦HF daily、大语言模型相关背景、功能和讨论点。
+24. [Evolution of AI in Education: Agentic Workflows](https://www.semanticscholar.org/paper/f8acab9a1a16b7e7a0a2d4f288a0e9817f61e812) - 131 pts
+   - 内容介绍：这篇来自 semanticscholar.org 的帖子主要介绍了：Evolution of AI in Education: Agentic Workflows相关内容，聚焦AI Agent、Computer Science、arXiv.org、人工智能、大语言模型相关背景、功能和讨论点。
+25. [Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface](https://arxiv.org/abs/2612.04309v1) - 112 pts
+   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface相关内容，聚焦大语言模型、cs.CR、cs.AI、cs.CL、人工智能、AI Agent、提示词工程、AI 安全相关背景、功能和讨论点。
+26. [SpatialDarwin: Harness Evolution for Spatial Reasoning](https://arxiv.org/abs/2612.04338v1) - 112 pts
+   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：SpatialDarwin: Harness Evolution for Spatial Reasoning相关内容，讨论 AI 编程工具的使用体验、限制和工作流变化。
+27. [From Vendor-Neutral Request to Paid Backend: Procurement Integrity at the Commitment Boundary of AI Coding Agents](https://arxiv.org/abs/2612.02980v1) - 112 pts
+   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：From Vendor-Neutral Request to Paid Backend: Procurement Integrity at the Commitment Boundary of AI 编程 Agents相关内容，聚焦浏览器自动化、网页操作和编程代理。
+28. [AI Agents and Agentic Systems: Redefining Global it Management](https://www.semanticscholar.org/paper/7c26f028e67cb4614c189279e9a3afabc192dab6) - 102 pts
+   - 内容介绍：这篇来自 semanticscholar.org 的帖子主要介绍了：AI Agents and Agentic Systems: Redefining Global it Management相关内容，聚焦AI Agent、Journal of Global Information Technology Management、人工智能、大语言模型相关背景、功能和讨论点。
+29. [对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”](https://www.qbitai.com/2026/12/514545.html) - 66 pts
+   - 内容介绍：这篇来自 qbitai.com 的帖子主要介绍了：对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”相关内容，聚焦资讯、沐晨科技、高阶数据、人工智能相关背景、功能和讨论点。
+30. [Multilingual Content Production with AI Assistance](https://arxiv.org/abs/2612.03978) - 56 pts
+   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：Multilingual Content Production with AI Assistance相关内容，聚焦papers.cool、人工智能、大语言模型、RAG相关背景、功能和讨论点。
 
 ## Research Papers
 
-1. [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442v1)
-   - 内容介绍：这篇 arXiv 论文主要介绍了：面向科研文献综述的 RAG/Agent 方法，关注检索增强、引用依据和论文阅读流程。
-   - Authors: Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo
-   - Categories: cs.AI, cs.CL, cs.SE
-   - Score: 225 | Why: fresh paper, matched AI agent, CS AI category, has PDF
-   - arXiv: https://arxiv.org/abs/2612.02442v1
-   - PDF: https://arxiv.org/pdf/2612.02442v1
-   - Google Scholar: https://scholar.google.com/scholar?q=Freehand%3A%20The%20Bitter%20Lesson%20Comes%20to%20Agent%20Harnesses
+1. [Grounded Policy Learning for Computer Use Agents](https://arxiv.org/abs/2612.04357v1)
+   - 内容介绍：这篇 arXiv 论文主要介绍了：AI Agent 方法，关注任务规划、工具调用、多步骤推理和实际应用场景。
+   - Authors: Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin
+   - Categories: cs.AI, cs.CL, cs.CV
+   - Score: 224 | Why: fresh paper, matched LLM, matched AI agent, CS AI category, has PDF
+   - arXiv: https://arxiv.org/abs/2612.04357v1
+   - PDF: https://arxiv.org/pdf/2612.04357v1
+   - Google Scholar: https://scholar.google.com/scholar?q=Grounded%20Policy%20Learning%20for%20Computer%20Use%20Agents
 
-2. [Evaluating Open-Ended Decision-Making with LLM-as-Environment](https://arxiv.org/abs/2612.02437v1)
+2. [SpatialDarwin: Harness Evolution for Spatial Reasoning](https://arxiv.org/abs/2612.04338v1)
+   - 内容介绍：这篇 arXiv 论文主要介绍了：多模态模型的训练与应用，关注视觉语言理解、跨模态推理和评测方法。
+   - Authors: Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani
+   - Categories: cs.CV, cs.AI, cs.LG
+   - Score: 223 | Why: fresh paper, matched LLM, matched AI agent, matched Multimodal, CS AI category
+   - arXiv: https://arxiv.org/abs/2612.04338v1
+   - PDF: https://arxiv.org/pdf/2612.04338v1
+   - Google Scholar: https://scholar.google.com/scholar?q=SpatialDarwin%3A%20Harness%20Evolution%20for%20Spatial%20Reasoning
+
+3. [AfterMath: Predicting 3D World Motion from Human and Robot Actions](https://arxiv.org/abs/2612.04328v1)
    - 内容介绍：这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。
-   - Authors: Caroline Choi, Neil Band, Nick Rui, Sandra Yang, Zeyneb Kaya, Ludwig Schmidt, Tengyu Ma
-   - Categories: cs.AI, cs.CL, cs.LG
-   - Score: 225 | Why: fresh paper, matched LLM, matched AI safety, CS AI category, has PDF
-   - arXiv: https://arxiv.org/abs/2612.02437v1
-   - PDF: https://arxiv.org/pdf/2612.02437v1
-   - Google Scholar: https://scholar.google.com/scholar?q=Evaluating%20Open-Ended%20Decision-Making%20with%20LLM-as-Environment
+   - Authors: Suyu Ye, Yash Jangir, Tianmin Shu, Homanga Bharadhwaj
+   - Categories: cs.CV, cs.AI, cs.RO
+   - Score: 216 | Why: fresh paper, matched AI safety, CS AI category, has PDF
+   - arXiv: https://arxiv.org/abs/2612.04328v1
+   - PDF: https://arxiv.org/pdf/2612.04328v1
+   - Google Scholar: https://scholar.google.com/scholar?q=AfterMath%3A%20Predicting%203D%20World%20Motion%20from%20Human%20and%20Robot%20Actions
 
-3. [The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice](https://arxiv.org/abs/2612.02409v1)
+4. [Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface](https://arxiv.org/abs/2612.04309v1)
    - 内容介绍：这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。
-   - Authors: Maciej Besta, Robert Gerstenberger, Iris Zoder, Konrad Patyński, Tommaso Kilian Sciolla, Felix Zimmer, Hubert Niewiadomski, Torsten Hoefler
-   - Categories: cs.AI, cs.CL, cs.CY, cs.LG
-   - Score: 225 | Why: fresh paper, matched LLM, matched AI agent, matched AI safety, CS AI category
-   - arXiv: https://arxiv.org/abs/2612.02409v1
-   - PDF: https://arxiv.org/pdf/2612.02409v1
-   - Google Scholar: https://scholar.google.com/scholar?q=The%2048%20Laws%20of%20LLM%20Power%3A%20Benchmarking%20and%20Mitigating%20Machiavellian%20Agent%20Advice
+   - Authors: Md Touhidul Islam, Khan Thamid Hasan, Md Shah Imran Shovon, Alaena Jayden Flores, Mark Tehranipoor, Farimah Farahmandi
+   - Categories: cs.CR, cs.AI, cs.CL
+   - Score: 216 | Why: fresh paper, matched LLM, matched AI agent, matched AI safety, CS AI category
+   - arXiv: https://arxiv.org/abs/2612.04309v1
+   - PDF: https://arxiv.org/pdf/2612.04309v1
+   - Google Scholar: https://scholar.google.com/scholar?q=Multi%20Surface%20Attack%3A%20An%20Agent%20Is%20Only%20as%20Safe%20as%20Its%20Weakest%20Surface
 
-4. [Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes](https://arxiv.org/abs/2612.02380v1)
-   - 内容介绍：这篇 arXiv 论文主要介绍了：大语言模型相关方法，关注模型能力、训练策略、推理表现和落地应用。
-   - Authors: Liang Yue, Eric A. Vance
-   - Categories: cs.LG, cs.AI, cs.CL
-   - Score: 225 | Why: fresh paper, matched LLM, CS AI category, has PDF
-   - arXiv: https://arxiv.org/abs/2612.02380v1
-   - PDF: https://arxiv.org/pdf/2612.02380v1
-   - Google Scholar: https://scholar.google.com/scholar?q=Taught%20Alike%2C%20Graded%20Alike%3A%20Why%20Better%20Models%20Make%20the%20Same%20Mistakes
-
-5. [OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights](https://arxiv.org/abs/2612.02432v1)
+5. [Cadence: Regulating the Speculation Externality in LLM Serving](https://arxiv.org/abs/2612.04294v1)
    - 内容介绍：这篇 arXiv 论文主要介绍了：面向科研文献综述的 RAG/Agent 方法，关注检索增强、引用依据和论文阅读流程。
-   - Authors: Yanqing Liu, Letian Zhang, Huaxiu Yao, Zeyu Zheng, Yuyin Zhou, Cihang Xie
-   - Categories: cs.CV, cs.CL, cs.IR
-   - Score: 223 | Why: fresh paper, matched RAG, matched Multimodal, matched AI safety, CS AI category
-   - arXiv: https://arxiv.org/abs/2612.02432v1
-   - PDF: https://arxiv.org/pdf/2612.02432v1
-   - Google Scholar: https://scholar.google.com/scholar?q=OpenEmbed%3A%20A%20Family%20of%20Frontier%20Multimodal%20Embedding%20Models%20with%20Open%20Data%2C%20Code%2C%20and%20Weights
+   - Authors: Swapnil Gandhi, Christos Kozyrakis
+   - Categories: cs.DC, cs.AI, cs.CL
+   - Score: 216 | Why: fresh paper, matched LLM, CS AI category, has PDF
+   - arXiv: https://arxiv.org/abs/2612.04294v1
+   - PDF: https://arxiv.org/pdf/2612.04294v1
+   - Google Scholar: https://scholar.google.com/scholar?q=Cadence%3A%20Regulating%20the%20Speculation%20Externality%20in%20LLM%20Serving
 
 
 ## 网页源覆盖
 
 - GitHub Trending: ok (16 parsed)（16 条）
-- HN Front Page: ok (29 parsed)（29 条）
-- HF Daily Papers: ok (86 parsed)（86 条）
+- HN Front Page: ok (30 parsed)（30 条）
+- HF Daily Papers: ok (64 parsed)（64 条）
 - QbitAI: ok (10 parsed)（10 条）
 - Solidot: ok (20 parsed)（20 条）
-- papers.cool: ok (141 parsed)（141 条）
+- papers.cool: ok (80 parsed)（80 条）
 
 ## 主题动量（来源份额 7 日变化）
 
-- GitHub：8 席 · 新增来源
-- Hacker News：7 席 · ↑ +0.124
-- GitHub Trending：7 席 · ↑ +0.133
+- GitHub：8 席 · ↑ +0.076
+- Hacker News：6 席 · ↓ -0.057
+- GitHub Trending：6 席 · ↓ -0.057
+- Semantic Scholar：3 席 · ↑ +0.057
 - arXiv：3 席 · → 持平
 - HF Papers：2 席 · → 持平
-- Solidot：1 席 · → 持平
 - QbitAI：1 席 · → 持平
 - papers.cool：1 席 · → 持平
 
 
 ## 执行告警
 
-- 源失败: Semantic Scholar: Semantic Scholar queries failed: LLM: HTTP 429; RAG: HTTP 429; AI agent: HTTP 429; AI coding: HTTP 429; Multimodal: HTTP 429; AI safety: HTTP 429
-- 查询告警: GitHub: rag: HTTP 403
+- 查询告警: GitHub: rag: HTTP 403; GitHub: claude: HTTP 403; GitHub: mcp: HTTP 403; GitHub: codex: HTTP 403; GitHub: ai-coding: HTTP 403; Semantic Scholar: LLM: HTTP 429; Semantic Scholar: RAG: HTTP 429; Semantic Scholar: AI coding: HTTP 429; Semantic Scholar: Multimodal: HTTP 429; Semantic Scholar: AI safety: HTTP 429

@@ -1,125 +1,8 @@
 {
-  "generatedAt": "2026-12-02T21:56:44.745Z",
+  "generatedAt": "2026-12-04T01:23:35.253Z",
   "retentionDays": 30,
   "timezone": "Asia/Shanghai",
   "days": [
-    {
-      "date": "2026-11-02",
-      "generatedAt": "2026-11-02T06:40:32.225Z",
-      "totalFetched": 464,
-      "uniqueCount": 390,
-      "recommendations": [
-        {
-          "title": "HackerTube: YouTube built from videos recommended by HN",
-          "url": "https://karpathy.bearblog.dev/hacker-tube/",
-          "source": "Hacker News",
-          "score": 4152,
-          "points": 2440
-        },
-        {
-          "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
-          "url": "https://hackerbooks.org",
-          "source": "Hacker News",
-          "score": 1954,
-          "points": 1199
-        },
-        {
-          "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
-          "url": "https://hackerbooks.org",
-          "source": "Hacker News",
-          "score": 1926,
-          "points": 1199
-        },
-        {
-          "title": "Ask HN: Which TV do you recommend for privacy?",
-          "url": "https://news.ycombinator.com/item?id=50328896",
-          "source": "Hacker News",
-          "score": 1359,
-          "points": 262
-        },
-        {
-          "title": "The AI cost of JavaScript frameworks",
-          "url": "https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/",
-          "source": "Hacker News",
-          "score": 1056,
-          "points": 345
-        }
-      ],
-      "paperRecommendations": [
-        {
-          "title": "Latent Reasoning in Continuous Space for Unified Multimodal Models",
-          "url": "https://arxiv.org/abs/2610.42149v1",
-          "source": "arXiv",
-          "score": 214
-        },
-        {
-          "title": "Context as Infrastructure: Knowledge Compilation for Retrieval in Agentic Systems with Harnesses",
-          "url": "https://arxiv.org/abs/2610.41172v1",
-          "source": "arXiv",
-          "score": 209
-        },
-        {
-          "title": "RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory",
-          "url": "https://arxiv.org/abs/2610.42141v1",
-          "source": "arXiv",
-          "score": 206
-        },
-        {
-          "title": "Subquadratic Attention with a Hierarchical Tree-Structured Indexer",
-          "url": "https://arxiv.org/abs/2610.42112v1",
-          "source": "arXiv",
-          "score": 206
-        },
-        {
-          "title": "Aligning MLLMs with the Latent Structure of Human Cognition via Behavior-Derived Semantic Dimensions",
-          "url": "https://arxiv.org/abs/2610.41951v1",
-          "source": "arXiv",
-          "score": 205
-        }
-      ],
-      "sourceMix": {
-        "Hacker News": 8,
-        "GitHub Trending": 6,
-        "GitHub": 8,
-        "arXiv": 3,
-        "QbitAI": 1,
-        "HF Papers": 2,
-        "Solidot": 1,
-        "papers.cool": 1
-      },
-      "coverage": [
-        {
-          "name": "GitHub Trending",
-          "status": "ok (17 parsed)",
-          "found": 17
-        },
-        {
-          "name": "HN Front Page",
-          "status": "ok (30 parsed)",
-          "found": 30
-        },
-        {
-          "name": "HF Daily Papers",
-          "status": "ok (17 parsed)",
-          "found": 17
-        },
-        {
-          "name": "QbitAI",
-          "status": "ok (10 parsed)",
-          "found": 10
-        },
-        {
-          "name": "Solidot",
-          "status": "ok (19 parsed)",
-          "found": 19
-        },
-        {
-          "name": "papers.cool",
-          "status": "ok (86 parsed)",
-          "found": 86
-        }
-      ]
-    },
     {
       "date": "2026-11-03",
       "generatedAt": "2026-11-03T07:09:52.370Z",
@@ -3507,6 +3390,123 @@
           "name": "papers.cool",
           "status": "ok (220 parsed)",
           "found": 220
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-02T21:56:44.512Z",
+      "totalFetched": 583,
+      "uniqueCount": 510,
+      "recommendations": [
+        {
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "source": "Hacker News",
+          "score": 3346,
+          "points": 1294
+        },
+        {
+          "title": "Fortnite is now available on Linux through Proton",
+          "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+          "source": "Hacker News",
+          "score": 1940,
+          "points": 842
+        },
+        {
+          "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+          "source": "Hacker News",
+          "score": 1656,
+          "points": 200
+        },
+        {
+          "title": "Ask HN: Who wants to be hired? (December 2026)",
+          "url": "https://news.ycombinator.com/item?id=50716605",
+          "source": "Hacker News",
+          "score": 1090,
+          "points": 65
+        },
+        {
+          "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+          "url": "https://deepmind.google/models/gemma/cellgemma/",
+          "source": "Hacker News",
+          "score": 927,
+          "points": 552
+        }
+      ],
+      "paperRecommendations": [
+        {
+          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+          "url": "https://arxiv.org/abs/2612.02442v1",
+          "source": "arXiv",
+          "score": 225
+        },
+        {
+          "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+          "url": "https://arxiv.org/abs/2612.02437v1",
+          "source": "arXiv",
+          "score": 225
+        },
+        {
+          "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+          "url": "https://arxiv.org/abs/2612.02409v1",
+          "source": "arXiv",
+          "score": 225
+        },
+        {
+          "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
+          "url": "https://arxiv.org/abs/2612.02380v1",
+          "source": "arXiv",
+          "score": 225
+        },
+        {
+          "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+          "url": "https://arxiv.org/abs/2612.02432v1",
+          "source": "arXiv",
+          "score": 223
+        }
+      ],
+      "sourceMix": {
+        "Hacker News": 7,
+        "GitHub Trending": 7,
+        "GitHub": 8,
+        "HF Papers": 2,
+        "arXiv": 3,
+        "Solidot": 1,
+        "QbitAI": 1,
+        "papers.cool": 1
+      },
+      "coverage": [
+        {
+          "name": "GitHub Trending",
+          "status": "ok (16 parsed)",
+          "found": 16
+        },
+        {
+          "name": "HN Front Page",
+          "status": "ok (29 parsed)",
+          "found": 29
+        },
+        {
+          "name": "HF Daily Papers",
+          "status": "ok (86 parsed)",
+          "found": 86
+        },
+        {
+          "name": "QbitAI",
+          "status": "ok (10 parsed)",
+          "found": 10
+        },
+        {
+          "name": "Solidot",
+          "status": "ok (20 parsed)",
+          "found": 20
+        },
+        {
+          "name": "papers.cool",
+          "status": "ok (141 parsed)",
+          "found": 141
         }
       ]
     }
