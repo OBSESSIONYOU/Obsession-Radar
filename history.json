@@ -1,125 +1,8 @@
 {
-  "generatedAt": "2026-12-04T01:23:35.253Z",
+  "generatedAt": "2026-12-05T08:18:58.872Z",
   "retentionDays": 30,
   "timezone": "Asia/Shanghai",
   "days": [
-    {
-      "date": "2026-11-03",
-      "generatedAt": "2026-11-03T07:09:52.370Z",
-      "totalFetched": 471,
-      "uniqueCount": 403,
-      "recommendations": [
-        {
-          "title": "Astra can read and write weights to improve Qwen",
-          "url": "https://rikiyat.github.io/blog/weight-space-programming/",
-          "source": "Hacker News",
-          "score": 4591,
-          "points": 2395
-        },
-        {
-          "title": "WTF Ubuntu?",
-          "url": "https://chalmovsky.com/posts/wtf-ubuntu",
-          "source": "Hacker News",
-          "score": 3149,
-          "points": 1437
-        },
-        {
-          "title": "Show HN: Subvocal – Talk to your computer without making noise",
-          "url": "https://news.ycombinator.com/item?id=50340088",
-          "source": "Hacker News",
-          "score": 1577,
-          "points": 649
-        },
-        {
-          "title": "Show HN: Subvocal – Talk to your computer without making noise",
-          "url": "https://news.ycombinator.com/item?id=50340088",
-          "source": "Hacker News",
-          "score": 1563,
-          "points": 649
-        },
-        {
-          "title": "US boy names that became girl names and vice versa",
-          "url": "https://namedaisy.com/blog/boy-names-that-became-girl-names",
-          "source": "Hacker News",
-          "score": 1278,
-          "points": 356
-        }
-      ],
-      "paperRecommendations": [
-        {
-          "title": "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments",
-          "url": "https://arxiv.org/abs/2611.03634v1",
-          "source": "arXiv",
-          "score": 230
-        },
-        {
-          "title": "D&A: Decoupling Description and Assessment Enables VLMs as Zero-Shot Robotic Reward Models",
-          "url": "https://arxiv.org/abs/2611.03622v1",
-          "source": "arXiv",
-          "score": 230
-        },
-        {
-          "title": "Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Human Demonstrations",
-          "url": "https://arxiv.org/abs/2611.03647v1",
-          "source": "arXiv",
-          "score": 229
-        },
-        {
-          "title": "Same Outputs, Different Scores: Auditing the Unchecked Graders of Multimodal LLM Benchmarks",
-          "url": "https://arxiv.org/abs/2611.03377v1",
-          "source": "arXiv",
-          "score": 229
-        },
-        {
-          "title": "Pixel: A Co-Designed Full-Stack Robot System for Learning General-Purpose Mobile Manipulation",
-          "url": "https://arxiv.org/abs/2611.03648v1",
-          "source": "arXiv",
-          "score": 228
-        }
-      ],
-      "sourceMix": {
-        "Hacker News": 8,
-        "GitHub Trending": 6,
-        "GitHub": 8,
-        "arXiv": 3,
-        "QbitAI": 1,
-        "HF Papers": 2,
-        "papers.cool": 1,
-        "Solidot": 1
-      },
-      "coverage": [
-        {
-          "name": "GitHub Trending",
-          "status": "ok (15 parsed)",
-          "found": 15
-        },
-        {
-          "name": "HN Front Page",
-          "status": "ok (30 parsed)",
-          "found": 30
-        },
-        {
-          "name": "HF Daily Papers",
-          "status": "ok (17 parsed)",
-          "found": 17
-        },
-        {
-          "name": "QbitAI",
-          "status": "ok (10 parsed)",
-          "found": 10
-        },
-        {
-          "name": "Solidot",
-          "status": "ok (20 parsed)",
-          "found": 20
-        },
-        {
-          "name": "papers.cool",
-          "status": "ok (86 parsed)",
-          "found": 86
-        }
-      ]
-    },
     {
       "date": "2026-11-04",
       "generatedAt": "2026-11-04T06:54:52.352Z",
@@ -3507,6 +3390,123 @@
           "name": "papers.cool",
           "status": "ok (141 parsed)",
           "found": 141
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "generatedAt": "2026-12-04T01:23:35.081Z",
+      "totalFetched": 492,
+      "uniqueCount": 429,
+      "recommendations": [
+        {
+          "title": "Cloudflare will be fully post-quantum in 2027",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "source": "Hacker News",
+          "score": 1869,
+          "points": 753
+        },
+        {
+          "title": "How Far Behind Are Open-Weight Models?",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "source": "Hacker News",
+          "score": 1615,
+          "points": 503
+        },
+        {
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "source": "Hacker News",
+          "score": 1572,
+          "points": 460
+        },
+        {
+          "title": "Prelude 9B open European model",
+          "url": "https://openeurollm.eu/blog/prelude-announcement",
+          "source": "Hacker News",
+          "score": 1446,
+          "points": 805
+        },
+        {
+          "title": "Rex is now available to everyone",
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "source": "Hacker News",
+          "score": 1303,
+          "points": 616
+        }
+      ],
+      "paperRecommendations": [
+        {
+          "title": "Grounded Policy Learning for Computer Use Agents",
+          "url": "https://arxiv.org/abs/2612.04357v1",
+          "source": "arXiv",
+          "score": 224
+        },
+        {
+          "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+          "url": "https://arxiv.org/abs/2612.04338v1",
+          "source": "arXiv",
+          "score": 223
+        },
+        {
+          "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+          "url": "https://arxiv.org/abs/2612.04328v1",
+          "source": "arXiv",
+          "score": 216
+        },
+        {
+          "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+          "url": "https://arxiv.org/abs/2612.04309v1",
+          "source": "arXiv",
+          "score": 216
+        },
+        {
+          "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+          "url": "https://arxiv.org/abs/2612.04294v1",
+          "source": "arXiv",
+          "score": 216
+        }
+      ],
+      "sourceMix": {
+        "Hacker News": 6,
+        "GitHub Trending": 6,
+        "GitHub": 8,
+        "HF Papers": 2,
+        "Semantic Scholar": 3,
+        "arXiv": 3,
+        "QbitAI": 1,
+        "papers.cool": 1
+      },
+      "coverage": [
+        {
+          "name": "GitHub Trending",
+          "status": "ok (16 parsed)",
+          "found": 16
+        },
+        {
+          "name": "HN Front Page",
+          "status": "ok (30 parsed)",
+          "found": 30
+        },
+        {
+          "name": "HF Daily Papers",
+          "status": "ok (64 parsed)",
+          "found": 64
+        },
+        {
+          "name": "QbitAI",
+          "status": "ok (10 parsed)",
+          "found": 10
+        },
+        {
+          "name": "Solidot",
+          "status": "ok (20 parsed)",
+          "found": 20
+        },
+        {
+          "name": "papers.cool",
+          "status": "ok (80 parsed)",
+          "found": 80
         }
       ]
     }
