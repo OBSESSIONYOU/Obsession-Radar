@@ -1,172 +1,172 @@
 # Obsession Radar
 
-Generated: 2026-10-24T14:11:33.439Z
-Fetched: 511 links | Unique: 436 | Candidates: 30
+Generated: 2026-12-05T08:18:58.671Z
+Fetched: 574 links | Unique: 504 | Candidates: 30
 
 ## Top 5 Recommendations
 
-1. [Today, we hacked what we'd set out to hack: the iPhone](https://blog.calif.io/p/iphone)
-   - 内容介绍：这篇来自 blog.calif.io 的帖子主要介绍了：Today, we hacked what we'd set out to hack: the iPhone相关内容，聚焦front page相关背景、功能和讨论点。
-   - Score: 2608 | Points: 964 | Comments: 619
-   - Why: high HN points, active discussion
-   - HN: https://news.ycombinator.com/item?id=50211474
-
-2. [Kimi K3.1 Pro and K3.1 Pro Highspeed](https://www.kimi.ai/blog/kimi-k3-1-pro)
-   - 内容介绍：这篇来自 kimi.ai 的帖子主要介绍了：Kimi K3.1 Pro and K3.1 Pro Highspeed相关内容，聚焦front page、人工智能相关背景、功能和讨论点。
-   - Score: 2553 | Points: 977 | Comments: 584
+1. [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
+   - 内容介绍：这篇来自 an.dywa.ng 的帖子主要介绍了：Did AI rediscover a cryptographic attack NSA had known since 2015?相关内容，聚焦front page、人工智能相关背景、功能和讨论点。
+   - Score: 2482 | Points: 870 | Comments: 600
    - Why: high HN points, active discussion, matched multiple AI queries
-   - HN: https://news.ycombinator.com/item?id=50212065
+   - HN: https://news.ycombinator.com/item?id=50762585
 
-3. [Local Wikipedia: Wikipedia, but only for things a half hour walk from you](https://edjefferson.com/localwiki/)
-   - 内容介绍：这篇来自 edjefferson.com 的帖子主要介绍了：Local Wikipedia: Wikipedia, but only for things a half hour walk from you相关内容，聚焦front page相关背景、功能和讨论点。
-   - Score: 2239 | Points: 1438 | Comments: 238
-   - Why: high HN points, active discussion
-   - HN: https://news.ycombinator.com/item?id=50202285
+2. [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
+   - 内容介绍：这篇来自 noemamag.com 的帖子主要介绍了：Intellectual Debt After Generative AI相关内容，聚焦front page、人工智能相关背景、功能和讨论点。
+   - Score: 1595 | Points: 563 | Comments: 383
+   - Why: high HN points, active discussion, matched multiple AI queries
+   - HN: https://news.ycombinator.com/item?id=50757517
 
-4. [Apple Music 404 Not Found](https://music.apple.com/this-url-doesnt-exist)
-   - 内容介绍：这篇来自 music.apple.com 的帖子主要介绍了：Apple Music 404 Not Found相关内容，聚焦front page相关背景、功能和讨论点。
-   - Score: 1549 | Points: 821 | Comments: 246
-   - Why: high HN points, active discussion
-   - HN: https://news.ycombinator.com/item?id=50207910
+3. [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)
+   - 内容介绍：这篇来自 reddit.com 的帖子主要介绍了：Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)相关内容，聚焦MCP、人工智能相关背景、功能和讨论点。
+   - Score: 1508 | Points: 592 | Comments: 329
+   - Why: high HN points, active discussion, matched multiple AI queries
+   - HN: https://news.ycombinator.com/item?id=50760520
 
-5. [Canadians are running out of time to oppose Bill C-22](https://www.eff.org/deeplinks/2026/10/canadians-are-running-out-time-oppose-dangerous-c-22-surveillance-bill)
-   - 内容介绍：这篇来自 eff.org 的帖子主要介绍了：Canadians are running out of time to oppose Bill C-22相关内容，聚焦front page相关背景、功能和讨论点。
-   - Score: 1104 | Points: 453 | Comments: 237
+4. [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com)
+   - 内容介绍：这篇来自 blesswrong.com 的帖子主要介绍了：Into which trinitarian heresy hath ye fallen?相关内容，聚焦front page相关背景、功能和讨论点。
+   - Score: 1395 | Points: 462 | Comments: 347
    - Why: high HN points, active discussion
-   - HN: https://news.ycombinator.com/item?id=50202114
+   - HN: https://news.ycombinator.com/item?id=50764235
+
+5. [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)
+   - 内容介绍：这篇来自 echo.ls 的帖子主要介绍了：My OpenAI Dot made a discovery without me asking相关内容，聚焦OpenAI、MCP相关背景、功能和讨论点。
+   - Score: 1157 | Points: 512 | Comments: 213
+   - Why: high HN points, active discussion, matched multiple AI queries, fresh today
+   - HN: https://news.ycombinator.com/item?id=50768834
 
 ## 30-Link Candidate Pool
 
-1. [Today, we hacked what we'd set out to hack: the iPhone](https://blog.calif.io/p/iphone) - 2608 pts
-   - 内容介绍：这篇来自 blog.calif.io 的帖子主要介绍了：Today, we hacked what we'd set out to hack: the iPhone相关内容，聚焦front page相关背景、功能和讨论点。
-2. [Kimi K3.1 Pro and K3.1 Pro Highspeed](https://www.kimi.ai/blog/kimi-k3-1-pro) - 2553 pts
-   - 内容介绍：这篇来自 kimi.ai 的帖子主要介绍了：Kimi K3.1 Pro and K3.1 Pro Highspeed相关内容，聚焦front page、人工智能相关背景、功能和讨论点。
-3. [Local Wikipedia: Wikipedia, but only for things a half hour walk from you](https://edjefferson.com/localwiki/) - 2239 pts
-   - 内容介绍：这篇来自 edjefferson.com 的帖子主要介绍了：Local Wikipedia: Wikipedia, but only for things a half hour walk from you相关内容，聚焦front page相关背景、功能和讨论点。
-4. [Apple Music 404 Not Found](https://music.apple.com/this-url-doesnt-exist) - 1549 pts
-   - 内容介绍：这篇来自 music.apple.com 的帖子主要介绍了：Apple Music 404 Not Found相关内容，聚焦front page相关背景、功能和讨论点。
-5. [Canadians are running out of time to oppose Bill C-22](https://www.eff.org/deeplinks/2026/10/canadians-are-running-out-time-oppose-dangerous-c-22-surveillance-bill) - 1104 pts
-   - 内容介绍：这篇来自 eff.org 的帖子主要介绍了：Canadians are running out of time to oppose Bill C-22相关内容，聚焦front page相关背景、功能和讨论点。
-6. [Dessa: Conversation Model trained only on speech](https://block.xyz/dessa) - 882 pts
-   - 内容介绍：这篇来自 block.xyz 的帖子主要介绍了：Dessa: Conversation Model trained only on speech相关内容，聚焦front page相关背景、功能和讨论点。
-7. [Hacker reverses Samsung TV, finds on-board AI listening OpenAI account suspended](https://www.reddit.com/r/antiai/comments/1xdv3e5/hacker_reverse_engineers_his_samsung_tv_and_finds/) - 638 pts
-   - 内容介绍：这篇来自 reddit.com 的帖子主要介绍了：Hacker reverses Samsung TV, finds on-board AI listening OpenAI account suspended相关内容，聚焦OpenAI、人工智能相关背景、功能和讨论点。
-8. [Hacker reverses Samsung TV, finds on-board AI listening OpenAI account suspended](https://www.reddit.com/r/antiai/comments/1xdv3e5/hacker_reverse_engineers_his_samsung_tv_and_finds/) - 637 pts
-   - 内容介绍：这篇来自 reddit.com 的帖子主要介绍了：Hacker reverses Samsung TV, finds on-board AI listening OpenAI account suspended相关内容，聚焦front page、人工智能、OpenAI相关背景、功能和讨论点。
-9. [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) - 613 pts
-   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：luongnv89/claude-howto相关内容，讨论 AI 编程工具的使用体验、限制和工作流变化。
-10. [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) - 597 pts
-   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：cloudflare/security-audit-skill相关内容，讨论 AI 编程工具的使用体验、限制和工作流变化。
-11. [pbakaus/impeccable](https://github.com/pbakaus/impeccable) - 580 pts
-   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：pbakaus/impeccable相关内容，聚焦trending、人工智能相关背景、功能和讨论点。
-12. [Nutlope/hallmark](https://github.com/Nutlope/hallmark) - 577 pts
-   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：Nutlope/hallmark相关内容，讨论 AI 编程工具的使用体验、限制和工作流变化。
-13. [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) - 567 pts
-   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：NVIDIA/OpenShell相关内容，聚焦trending、人工智能、AI Agent相关背景、功能和讨论点。
-14. [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) - 555 pts
-   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：google-gemini/gemini-cli相关内容，聚焦trending、人工智能、AI Agent、Gemini相关背景、功能和讨论点。
-15. [morluto/rea](https://github.com/morluto/rea) - 504 pts
+1. [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) - 2482 pts
+   - 内容介绍：这篇来自 an.dywa.ng 的帖子主要介绍了：Did AI rediscover a cryptographic attack NSA had known since 2015?相关内容，聚焦front page、人工智能相关背景、功能和讨论点。
+2. [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) - 1595 pts
+   - 内容介绍：这篇来自 noemamag.com 的帖子主要介绍了：Intellectual Debt After Generative AI相关内容，聚焦front page、人工智能相关背景、功能和讨论点。
+3. [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) - 1508 pts
+   - 内容介绍：这篇来自 reddit.com 的帖子主要介绍了：Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)相关内容，聚焦MCP、人工智能相关背景、功能和讨论点。
+4. [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com) - 1395 pts
+   - 内容介绍：这篇来自 blesswrong.com 的帖子主要介绍了：Into which trinitarian heresy hath ye fallen?相关内容，聚焦front page相关背景、功能和讨论点。
+5. [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) - 1157 pts
+   - 内容介绍：这篇来自 echo.ls 的帖子主要介绍了：My OpenAI Dot made a discovery without me asking相关内容，聚焦OpenAI、MCP相关背景、功能和讨论点。
+6. [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) - 1156 pts
+   - 内容介绍：这篇来自 echo.ls 的帖子主要介绍了：My OpenAI Dot made a discovery without me asking相关内容，聚焦front page、OpenAI相关背景、功能和讨论点。
+7. [mattpocock/skills](https://github.com/mattpocock/skills) - 632 pts
+   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：mattpocock/skills相关内容，聚焦trending、AI Agent相关背景、功能和讨论点。
+8. [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) - 580 pts
+   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：TauricResearch/TradingAgents相关内容，聚焦trending、AI Agent相关背景、功能和讨论点。
+9. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) - 555 pts
+   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：ChromeDevTools/chrome-devtools-mcp相关内容，聚焦浏览器自动化、网页操作和编程代理。
+10. [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - 527 pts
+   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：bitcoin/bitcoin相关内容，聚焦trending相关背景、功能和讨论点。
+11. [andrewyng/openworker](https://github.com/andrewyng/openworker) - 517 pts
+   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：andrewyng/openworker相关内容，聚焦trending相关背景、功能和讨论点。
+12. [cursor/plugins](https://github.com/cursor/plugins) - 515 pts
+   - 内容介绍：这篇来自 github.com 的帖子主要介绍了：cursor/plugins相关内容，聚焦trending相关背景、功能和讨论点。
+13. [morluto/rea](https://github.com/morluto/rea) - 512 pts
    - 内容介绍：这个 GitHub 项目主要介绍了：围绕 MCP 生态的开源项目，关注工具接入、上下文协议和 agent 集成。
-16. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - 491 pts
+14. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - 493 pts
    - 内容介绍：这个 GitHub 项目主要介绍了：面向 AI 编程的开源项目，关注代码生成、开发工作流和工程自动化。
-17. [n8n-io/n8n](https://github.com/n8n-io/n8n) - 486 pts
+15. [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - 482 pts
    - 内容介绍：这个 GitHub 项目主要介绍了：围绕 MCP 生态的开源项目，关注工具接入、上下文协议和 agent 集成。
-18. [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - 483 pts
-   - 内容介绍：这个 GitHub 项目主要介绍了：面向 AI Agent 的开源框架，关注任务编排、工具调用和自动化执行。
-19. [langgenius/dify](https://github.com/langgenius/dify) - 473 pts
+16. [n8n-io/n8n](https://github.com/n8n-io/n8n) - 480 pts
+   - 内容介绍：这个 GitHub 项目主要介绍了：围绕 MCP 生态的开源项目，关注工具接入、上下文协议和 agent 集成。
+17. [langgenius/dify](https://github.com/langgenius/dify) - 472 pts
    - 内容介绍：这个 GitHub 项目主要介绍了：面向 RAG 的开源工具，关注向量检索、知识库接入和工程集成。
-20. [huggingface/transformers](https://github.com/huggingface/transformers) - 469 pts
+18. [langchain-ai/langchain](https://github.com/langchain-ai/langchain) - 472 pts
+   - 内容介绍：这个 GitHub 项目主要介绍了：面向 RAG 的开源工具，关注向量检索、知识库接入和工程集成。
+19. [huggingface/transformers](https://github.com/huggingface/transformers) - 469 pts
    - 内容介绍：这个 GitHub 项目主要介绍了：大语言模型相关开源项目，关注模型应用、推理能力和工程落地。
-21. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - 467 pts
-   - 内容介绍：这个 GitHub 项目主要介绍了：面向 AI Agent 的开源框架，关注任务编排、工具调用和自动化执行。
-22. [langchain-ai/langchain](https://github.com/langchain-ai/langchain) - 462 pts
+20. [open-webui/open-webui](https://github.com/open-webui/open-webui) - 467 pts
    - 内容介绍：这个 GitHub 项目主要介绍了：面向 RAG 的开源工具，关注向量检索、知识库接入和工程集成。
-23. [WeVisOne-VL: Unified Visual Perception from Objects to Pixels](https://huggingface.co/papers/2610.31329) - 293 pts
-   - 内容介绍：这篇来自 huggingface.co 的帖子主要介绍了：WeVisOne-VL: Unified Visual Perception from Objects to Pixels相关内容，聚焦HF daily、大语言模型相关背景、功能和讨论点。
-24. [Making MLLM Latents Matter: Factor-Aware Predictive Learning for Cinematic Video Generation](https://huggingface.co/papers/2610.30926) - 232 pts
-   - 内容介绍：这篇来自 huggingface.co 的帖子主要介绍了：Making MLLM Latents Matter: Factor-Aware Predictive Learning for Cinematic Video Generation相关内容，涵盖视频帧提取、转录、本地运行和多模态理解。
-25. [DuoCook: An Overcooked-Inspired Benchmark for Visual Planning and Coordination](https://arxiv.org/abs/2610.31511v1) - 126 pts
-   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：DuoCook: An Overcooked-Inspired Benchmark for Visual Planning and Coordination相关内容，聚焦浏览器自动化、网页操作和编程代理。
-26. [Cost-Aware Abstention for LLM-Based IT Ticket Classification](https://arxiv.org/abs/2610.31657v1) - 112 pts
-   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：Cost-Aware Abstention for LLM-Based IT Ticket Classification相关内容，关注成本结构、定价策略和实际落地收益。
-27. [Training Small Language Models for Transferable Tool Selection](https://arxiv.org/abs/2610.31483v1) - 112 pts
-   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：Training Small Language Models for Transferable Tool Selection相关内容，聚焦AI Agent、cs.LG、cs.AI、人工智能、大语言模型、OpenAI、Anthropic、Claude相关背景、功能和讨论点。
-28. [企业AI需要两个世界模型](https://www.qbitai.com/2026/10/505032.html) - 70 pts
-   - 内容介绍：这篇来自 qbitai.com 的帖子主要介绍了：企业AI需要两个世界模型相关内容，聚焦资讯、世界模型、特赞、人工智能、AI Agent相关背景、功能和讨论点。
-29. [Low-Bit N-Gram Embeddings for Language Models](https://arxiv.org/abs/2610.31646) - 56 pts
-   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：Low-Bit N-Gram Embeddings for Language Models相关内容，聚焦papers.cool、大语言模型、RAG、DeepSeek相关背景、功能和讨论点。
-30. [Google 修改隐私条款将 Gmail 和照片数据用于个性化广告](https://www.solidot.org/story?sid=85698) - 41 pts
-   - 内容介绍：这篇来自 solidot.org 的帖子主要介绍了：Google 修改隐私条款将 Gmail 和照片数据用于个性化广告相关内容，聚焦AI 信息雷达相关背景、功能和讨论点。
+21. [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://huggingface.co/papers/2611.41659) - 335 pts
+   - 内容介绍：这篇来自 huggingface.co 的帖子主要介绍了：Time to Ground: Can GUI Grounding Match Human Efficiency?相关内容，关注成本结构、定价策略和实际落地收益。
+22. [PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act](https://huggingface.co/papers/2612.00725) - 310 pts
+   - 内容介绍：这篇来自 huggingface.co 的帖子主要介绍了：PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act相关内容，聚焦HF daily、大语言模型、AI Agent相关背景、功能和讨论点。
+23. [PROV-AGENT: Unified Provenance for Tracking AI Agent Interactions in Agentic Workflows](https://www.semanticscholar.org/paper/8aee282cc6fd93cc7ef2abfc36b7d80d82f9edb8) - 200 pts
+   - 内容介绍：这篇来自 semanticscholar.org 的帖子主要介绍了：MCP 云服务 Manufact 以及 MCP 应用生产化，聚焦 MCP 服务部署、测试、监控和商店发布。
+24. [Evolution of AI in Education: Agentic Workflows](https://www.semanticscholar.org/paper/f8acab9a1a16b7e7a0a2d4f288a0e9817f61e812) - 131 pts
+   - 内容介绍：这篇来自 semanticscholar.org 的帖子主要介绍了：Evolution of AI in Education: Agentic Workflows相关内容，聚焦AI Agent、Computer Science、arXiv.org、人工智能、大语言模型相关背景、功能和讨论点。
+25. [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](https://arxiv.org/abs/2612.06141v1) - 112 pts
+   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education相关内容，讨论 AI 编程工具的使用体验、限制和工作流变化。
+26. [AI Agents and Agentic Systems: Redefining Global it Management](https://www.semanticscholar.org/paper/7c26f028e67cb4614c189279e9a3afabc192dab6) - 102 pts
+   - 内容介绍：这篇来自 semanticscholar.org 的帖子主要介绍了：AI Agents and Agentic Systems: Redefining Global it Management相关内容，聚焦AI Agent、Journal of Global Information Technology Management、人工智能、大语言模型相关背景、功能和讨论点。
+27. [Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs](https://arxiv.org/abs/2612.06243v1) - 98 pts
+   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs相关内容，聚焦大语言模型、cs.CL、cs.AI、cs.LG、人工智能、提示词工程、AI 安全相关背景、功能和讨论点。
+28. [Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It](https://arxiv.org/abs/2612.04613v1) - 98 pts
+   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：Don't Over-Engineer It: AI 编程 Agents Write Too Much Code, and a Short Prompt Reduces It相关内容，聚焦浏览器自动化、网页操作和编程代理。
+29. [Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It](https://arxiv.org/abs/2612.04613) - 70 pts
+   - 内容介绍：这篇来自 arxiv.org 的帖子主要介绍了：Don't Over-Engineer It: AI 编程 Agents Write Too Much Code, and a Short Prompt Reduces It相关内容，聚焦浏览器自动化、网页操作和编程代理。
+30. [AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题](https://www.qbitai.com/2026/12/514926.html) - 56 pts
+   - 内容介绍：这篇来自 qbitai.com 的帖子主要介绍了：AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题相关内容，聚焦资讯、infoq、人工智能、AI Agent相关背景、功能和讨论点。
 
 ## Research Papers
 
-1. [Cost-Aware Abstention for LLM-Based IT Ticket Classification](https://arxiv.org/abs/2610.31657v1)
+1. [Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs](https://arxiv.org/abs/2612.06243v1)
+   - 内容介绍：这篇 arXiv 论文主要介绍了：AI 安全与模型评测方向，关注对齐、可靠性、风险识别和评测基准。
+   - Authors: Mohit Singh Chauhan, Dylan Bouchard
+   - Categories: cs.CL, cs.AI, cs.LG
+   - Score: 221 | Why: fresh paper, matched LLM, matched AI safety, CS AI category, has PDF
+   - arXiv: https://arxiv.org/abs/2612.06243v1
+   - PDF: https://arxiv.org/pdf/2612.06243v1
+   - Google Scholar: https://scholar.google.com/scholar?q=Take%20It%20with%20a%20Grain%20of%20Salt%3A%20When%20Watermarking%20Undermines%20Uncertainty%20Quantification%20for%20LLMs
+
+2. [Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests](https://arxiv.org/abs/2612.06172v1)
+   - 内容介绍：这篇 arXiv 论文主要介绍了：AI 编程与代码生成方法，关注开发任务自动化、程序理解和工程评测。
+   - Authors: Zainb Maged Arafa Zahran, Fatma Yousuf Mohamed Abu Al Wafa, Wafaa Mohamed Elsayed Ahmed, Mostafa Mohamed Mostafa Mohamed Elsayed, Timofey Sanko, Yuan Tian
+   - Categories: cs.AI, cs.CL, cs.SE
+   - Score: 221 | Why: fresh paper, matched AI agent, matched AI coding, CS AI category, has PDF
+   - arXiv: https://arxiv.org/abs/2612.06172v1
+   - PDF: https://arxiv.org/pdf/2612.06172v1
+   - Google Scholar: https://scholar.google.com/scholar?q=Style%20or%20Signature%3F%20Emoji%20Fingerprints%20of%20AI%20Coding%20Agents%20in%20Pull%20Requests
+
+3. [Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning](https://arxiv.org/abs/2612.05414v1)
    - 内容介绍：这篇 arXiv 论文主要介绍了：面向科研文献综述的 RAG/Agent 方法，关注检索增强、引用依据和论文阅读流程。
-   - Authors: Sachin Gupta
-   - Categories: cs.LG, cs.AI, cs.CL
-   - Score: 219 | Why: fresh paper, matched LLM, matched AI safety, CS AI category, has PDF
-   - arXiv: https://arxiv.org/abs/2610.31657v1
-   - PDF: https://arxiv.org/pdf/2610.31657v1
-   - Google Scholar: https://scholar.google.com/scholar?q=Cost-Aware%20Abstention%20for%20LLM-Based%20IT%20Ticket%20Classification
+   - Authors: Qunhui Zhang
+   - Categories: cs.IR, cs.AI, cs.CL
+   - Score: 219 | Why: fresh paper, matched RAG, matched LLM, CS AI category, has PDF
+   - arXiv: https://arxiv.org/abs/2612.05414v1
+   - PDF: https://arxiv.org/pdf/2612.05414v1
+   - Google Scholar: https://scholar.google.com/scholar?q=Ontology-RAG%3A%20Zero-LLM-Index%20Subject-Document%20Ontologies%20and%20Receiver-Typed%20VirtualSet%20Traversal%20for%20Multi-Hop%20Reasoning
 
-2. [MoG-VLM: Efficient Video Anomaly Detection through Motion-Guided Vision-Language Models](https://arxiv.org/abs/2610.31478v1)
-   - 内容介绍：这篇 arXiv 论文主要介绍了：面向科研文献综述的 RAG/Agent 方法，关注检索增强、引用依据和论文阅读流程。
-   - Authors: Khaled Waleed Dawoud, Muhammad Zaigham Zaheer, Khan Muhammad, Muhammad Haris Khan
-   - Categories: cs.CV, cs.AI, cs.LG
-   - Score: 219 | Why: fresh paper, matched LLM, matched Multimodal, CS AI category, has PDF
-   - arXiv: https://arxiv.org/abs/2610.31478v1
-   - PDF: https://arxiv.org/pdf/2610.31478v1
-   - Google Scholar: https://scholar.google.com/scholar?q=MoG-VLM%3A%20Efficient%20Video%20Anomaly%20Detection%20through%20Motion-Guided%20Vision-Language%20Models
+4. [What Do Code Judges Add Beyond Public Tests and Generator Priors?](https://arxiv.org/abs/2612.05399v1)
+   - 内容介绍：这篇 arXiv 论文主要介绍了：AI 编程与代码生成方法，关注开发任务自动化、程序理解和工程评测。
+   - Authors: Taleb Alhajji, Yonghong He
+   - Categories: cs.SE, cs.CL, cs.LG
+   - Score: 219 | Why: fresh paper, matched AI coding, CS AI category, has PDF
+   - arXiv: https://arxiv.org/abs/2612.05399v1
+   - PDF: https://arxiv.org/pdf/2612.05399v1
+   - Google Scholar: https://scholar.google.com/scholar?q=What%20Do%20Code%20Judges%20Add%20Beyond%20Public%20Tests%20and%20Generator%20Priors%3F
 
-3. [Would an LLM Match into a Residency? Uncertainty, Reasoning and Image Use of Open Language Models on the Spanish MIR Examination](https://arxiv.org/abs/2610.31586v1)
-   - 内容介绍：这篇 arXiv 论文主要介绍了：大语言模型相关方法，关注模型能力、训练策略、推理表现和落地应用。
-   - Authors: Miguel Fernandez-de-Retana, Unai Zulaika, Ruben Sanchez-Corcuera, Aritz Bilbao-Jayo, Aitor Almeida
-   - Categories: cs.CL, cs.AI, cs.CY, cs.LG
-   - Score: 217 | Why: fresh paper, matched LLM, CS AI category, has PDF
-   - arXiv: https://arxiv.org/abs/2610.31586v1
-   - PDF: https://arxiv.org/pdf/2610.31586v1
-   - Google Scholar: https://scholar.google.com/scholar?q=Would%20an%20LLM%20Match%20into%20a%20Residency%3F%20Uncertainty%2C%20Reasoning%20and%20Image%20Use%20of%20Open%20Language%20Models%20on%20the%20Spanish%20MIR%20Examination
-
-4. [Sensorimotor Alignment: A Platonic Proxy for Embodied Policy Success](https://arxiv.org/abs/2610.31670v1)
+5. [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](https://arxiv.org/abs/2612.06297v1)
    - 内容介绍：这篇 arXiv 论文主要介绍了：多模态模型的训练与应用，关注视觉语言理解、跨模态推理和评测方法。
-   - Authors: Yunfei Xie, Howard H. Qian, Shiyi Lan, Kaiyu Hang, Chen Wei
-   - Categories: cs.CV, cs.LG, cs.RO
-   - Score: 211 | Why: fresh paper, matched LLM, matched Multimodal, matched AI safety, CS AI category
-   - arXiv: https://arxiv.org/abs/2610.31670v1
-   - PDF: https://arxiv.org/pdf/2610.31670v1
-   - Google Scholar: https://scholar.google.com/scholar?q=Sensorimotor%20Alignment%3A%20A%20Platonic%20Proxy%20for%20Embodied%20Policy%20Success
-
-5. [METTA: Memory-Enhanced Test-Time Adaptation for Meta-Reinforcement Learning](https://arxiv.org/abs/2610.31656v1)
-   - 内容介绍：这篇 arXiv 论文主要介绍了：AI Agent 方法，关注任务规划、工具调用、多步骤推理和实际应用场景。
-   - Authors: Ali Najar, Hosein Hasani, Amir Kooshan Fattah, Yasamin Rajabi, Mahdieh Soleymani Baghshah
-   - Categories: cs.LG, cs.AI
-   - Score: 211 | Why: fresh paper, matched AI agent, CS AI category, has PDF
-   - arXiv: https://arxiv.org/abs/2610.31656v1
-   - PDF: https://arxiv.org/pdf/2610.31656v1
-   - Google Scholar: https://scholar.google.com/scholar?q=METTA%3A%20Memory-Enhanced%20Test-Time%20Adaptation%20for%20Meta-Reinforcement%20Learning
+   - Authors: Mingfei Chen, Amrita Mazumdar, Elie Aljalbout, Alperen Degirmenci, Shengze Wang, Claudia D'Arpino, Christian Jacobsen, Yashraj Narang, Eli Shlizerman, Shalini De Mello, Koki Nagano
+   - Categories: cs.RO, cs.AI, cs.CV, cs.HC
+   - Score: 214 | Why: fresh paper, matched Multimodal, CS AI category, has PDF
+   - arXiv: https://arxiv.org/abs/2612.06297v1
+   - PDF: https://arxiv.org/pdf/2612.06297v1
+   - Google Scholar: https://scholar.google.com/scholar?q=RoboLINE%3A%20Learning%20Interaction-Aware%20Navigation%20from%20Egocentric%20Human%20Videos
 
 
 ## 网页源覆盖
 
-- GitHub Trending: ok (10 parsed)（10 条）
+- GitHub Trending: ok (11 parsed)（11 条）
 - HN Front Page: ok (30 parsed)（30 条）
-- HF Daily Papers: ok (50 parsed)（50 条）
+- HF Daily Papers: ok (78 parsed)（78 条）
 - QbitAI: ok (10 parsed)（10 条）
 - Solidot: ok (20 parsed)（20 条）
-- papers.cool: ok (117 parsed)（117 条）
+- papers.cool: ok (115 parsed)（115 条）
 
 ## 主题动量（来源份额 7 日变化）
 
-- Hacker News：8 席 · ↓ -0.133
-- GitHub：8 席 · ↓ -0.229
-- GitHub Trending：6 席 · ↑ +0.2
+- GitHub：8 席 · ↑ +0.076
+- Hacker News：6 席 · → 持平
+- GitHub Trending：6 席 · ↓ -0.024
+- Semantic Scholar：3 席 · 新增来源
 - arXiv：3 席 · → 持平
-- HF Papers：2 席 · ↑ +0.067
-- QbitAI：1 席 · ↑ +0.033
-- papers.cool：1 席 · ↑ +0.033
-- Solidot：1 席 · 新增来源
+- HF Papers：2 席 · → 持平
+- papers.cool：1 席 · → 持平
+- QbitAI：1 席 · → 持平
 
 
 ## 执行告警
 
-- 源失败: Semantic Scholar: Semantic Scholar queries failed: LLM: HTTP 429; RAG: HTTP 429; AI agent: HTTP 429; AI coding: HTTP 429; Multimodal: HTTP 429; AI safety: HTTP 429
+- 查询告警: GitHub: claude: HTTP 403; Semantic Scholar: LLM: HTTP 429; Semantic Scholar: RAG: HTTP 429; Semantic Scholar: AI coding: HTTP 429; Semantic Scholar: Multimodal: HTTP 429; Semantic Scholar: AI safety: HTTP 429

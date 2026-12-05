@@ -1,13 +1,18 @@
 window.AGENTS_RADAR_LITE_LAST_RUN = {
-  "startedAt": "2026-10-24T14:11:10.924Z",
-  "finishedAt": "2026-10-24T14:11:33.447Z",
+  "startedAt": "2026-12-05T08:18:41.018Z",
+  "finishedAt": "2026-12-05T08:18:58.676Z",
   "ok": true,
   "exitCode": 0,
   "message": "Daily radar updated successfully.",
   "diagnostics": {
-    "errors": [
-      "Semantic Scholar: Semantic Scholar queries failed: LLM: HTTP 429; RAG: HTTP 429; AI agent: HTTP 429; AI coding: HTTP 429; Multimodal: HTTP 429; AI safety: HTTP 429"
-    ],
-    "warnings": []
+    "errors": [],
+    "warnings": [
+      "GitHub: claude: HTTP 403",
+      "Semantic Scholar: LLM: HTTP 429",
+      "Semantic Scholar: RAG: HTTP 429",
+      "Semantic Scholar: AI coding: HTTP 429",
+      "Semantic Scholar: Multimodal: HTTP 429",
+      "Semantic Scholar: AI safety: HTTP 429"
+    ]
   }
 };
